@@ -1,0 +1,1766 @@
+{
+  "versione": 1,
+  "id": "acquisizione-capacita-relazionali-gestionali",
+  "materia": "Acquisizione di capacità relazionali e gestionali",
+  "durataMinuti": 60,
+  "soglia": {
+    "unita": "sezioni",
+    "criterio": "maggioranza-corrette"
+  },
+  "categorie": [
+    {
+      "id": "se-stessi",
+      "nome": "Comunicazione con se stessi",
+      "sezione": "Relazionale",
+      "quota": 4
+    },
+    {
+      "id": "con-altri",
+      "nome": "Comunicazione con gli altri",
+      "sezione": "Relazionale",
+      "quota": 4
+    },
+    {
+      "id": "vendita",
+      "nome": "Vendita",
+      "sezione": "Relazionale",
+      "quota": 4
+    },
+    {
+      "id": "marketing",
+      "nome": "Marketing",
+      "sezione": "Relazionale",
+      "quota": 4
+    },
+    {
+      "id": "gestionale",
+      "nome": "Gestionale",
+      "sezione": "Gestionale",
+      "quota": 10
+    }
+  ],
+  "punteggi": {
+    "singola": {
+      "corretta": 2,
+      "errata": -1,
+      "omessa": -1
+    },
+    "multipla": {
+      "corretta": 2,
+      "errata": 1,
+      "omessa": 1
+    },
+    "aperta": {
+      "corretta": 2,
+      "errata": 1,
+      "omessa": 1
+    },
+    "riempimento": {
+      "corretta": 2,
+      "errata": 1,
+      "omessa": 1
+    }
+  },
+  "domande": [
+    {
+      "id": "se-stessi-01",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Quale frase è un autolimite nella vendita?",
+      "opzioni": [
+        "«Quale bisogno posso capire meglio?»",
+        "«Posso preparare una proposta utile.»",
+        "«Non mi sono laureato per vendere.»"
+      ],
+      "corretta": 2,
+      "spiegazione": "L’autolimite è una convinzione che chiude la possibilità di agire prima di mettersi alla prova."
+    },
+    {
+      "id": "se-stessi-02",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Come riconosci una giustificazione secondo la lezione?",
+      "opzioni": [
+        "Hai confrontato due azioni e ne scegli una.",
+        "Hai verificato l’esito di un tentativo.",
+        "Alla domanda «Che cosa posso fare io?» non individui alcuna tua azione."
+      ],
+      "corretta": 2,
+      "spiegazione": "La domanda riporta l’attenzione sulla propria capacità di intervenire."
+    },
+    {
+      "id": "se-stessi-03",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Quando diventa evidente che un’abitudine è un vincolo?",
+      "opzioni": [
+        "Quando la si insegna a un collega.",
+        "Quando si prova a modificarla e si avverte resistenza.",
+        "Quando la si ripete senza pensarci."
+      ],
+      "corretta": 1,
+      "spiegazione": "Il tentativo di cambiare rende visibile il vincolo."
+    },
+    {
+      "id": "se-stessi-04",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Quando la perseveranza può trasformarsi in testardaggine?",
+      "opzioni": [
+        "Quando si chiede un riscontro prima di proseguire.",
+        "Quando si insiste nello stesso errore senza correggersi.",
+        "Quando si mantiene l’obiettivo cambiando metodo."
+      ],
+      "corretta": 1,
+      "spiegazione": "La perseveranza è utile se resta compatibile con la correzione della rotta."
+    },
+    {
+      "id": "se-stessi-05",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Qual è il rischio di un’indipendenza spinta all’eccesso?",
+      "opzioni": [
+        "Farsi carico delle decisioni del gruppo.",
+        "Delegare troppo presto.",
+        "Diventare autoreferenziali e isolarsi."
+      ],
+      "corretta": 2,
+      "spiegazione": "L’indipendenza aiuta a decidere, ma in eccesso può chiudere al confronto."
+    },
+    {
+      "id": "se-stessi-06",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Come conviene valutare un tratto caratteriale per un ruolo?",
+      "opzioni": [
+        "Con una graduatoria valida per tutti i ruoli.",
+        "Solo in base a quanto il tratto è visibile.",
+        "In base alla sua utilità e al suo dosaggio in quel contesto."
+      ],
+      "corretta": 2,
+      "spiegazione": "Una caratteristica può essere utile in un ruolo e controproducente in un altro."
+    },
+    {
+      "id": "se-stessi-07",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Che cosa si cerca di capire mappando gli atteggiamenti?",
+      "opzioni": [
+        "Quanto le caratteristiche personali sono adatte alle richieste del ruolo.",
+        "Quanto è alto il quoziente intellettivo.",
+        "Quanta formazione tecnica è stata completata."
+      ],
+      "corretta": 0,
+      "spiegazione": "La mappatura riguarda gli atteggiamenti e il loro rapporto con il ruolo."
+    },
+    {
+      "id": "se-stessi-08",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Che cosa può accadere quando ruolo e talenti sono allineati?",
+      "opzioni": [
+        "Crescono motivazione e produttività.",
+        "Le competenze professionali diventano superflue.",
+        "Il bisogno di feedback scompare."
+      ],
+      "corretta": 0,
+      "spiegazione": "Il ruolo consente di utilizzare le capacità personali nel lavoro quotidiano."
+    },
+    {
+      "id": "se-stessi-09",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Che cosa suggeriscono gli appunti quando un ruolo impedisce stabilmente di esprimere i propri talenti?",
+      "opzioni": [
+        "Chiedere più procedure per compensare ogni disallineamento.",
+        "Valutare un ruolo più adatto.",
+        "Intensificare ogni tratto della personalità nella stessa misura."
+      ],
+      "corretta": 1,
+      "spiegazione": "Cambiare ruolo può essere più realistico che cambiare personalità."
+    },
+    {
+      "id": "se-stessi-10",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Come si manifesta una determinazione ben dosata al banco?",
+      "opzioni": [
+        "Si espone con chiarezza l’intenzione, lasciando spazio al cliente.",
+        "Si evita di prendere posizione per non influenzare la decisione.",
+        "Si ripete la proposta finché il cliente cede."
+      ],
+      "corretta": 0,
+      "spiegazione": "La determinazione rende chiara la proposta senza diventare imposizione."
+    },
+    {
+      "id": "se-stessi-11",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Perché l’esperienza può ostacolare il cambiamento?",
+      "opzioni": [
+        "L’esperienza rende impossibile misurare i risultati.",
+        "Un metodo abituale può rendere più difficile vedere alternative.",
+        "Una strategia già usata non può più funzionare."
+      ],
+      "corretta": 1,
+      "spiegazione": "L’esperienza aiuta, ma l’attaccamento al metodo può ridurre la capacità di adattarsi."
+    },
+    {
+      "id": "se-stessi-12",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Che cosa distingue un atteggiamento responsabile davanti a un risultato deludente?",
+      "opzioni": [
+        "Ripetere la procedura senza analizzare il risultato.",
+        "Spiegare soltanto perché dipende dagli altri.",
+        "Cercare cosa si può cambiare nella propria azione."
+      ],
+      "corretta": 2,
+      "spiegazione": "La responsabilità porta a esaminare il proprio margine d’azione."
+    },
+    {
+      "id": "se-stessi-13",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Un farmacista pensa «tutti scelgono in base al prezzo». Come può mettere alla prova questa convinzione?",
+      "opzioni": [
+        "Eliminando le proposte fuori promozione.",
+        "Chiedendo ai clienti quali aspetti hanno pesato nella scelta.",
+        "Misurando solo il numero di prodotti scontati acquistati."
+      ],
+      "corretta": 1,
+      "spiegazione": "Le risposte del cliente aiutano a distinguere il prezzo dagli altri elementi di valore."
+    },
+    {
+      "id": "se-stessi-14",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Quale comportamento aiuta a modificare un’abitudine al banco?",
+      "opzioni": [
+        "Attendere di sentirsi completamente pronti.",
+        "Provare una modifica concreta e osservare la risposta del cliente.",
+        "Limitarsi a spiegare perché l’abitudine si è formata."
+      ],
+      "corretta": 1,
+      "spiegazione": "Cambiare un comportamento specifico permette di verificare effetti reali."
+    },
+    {
+      "id": "se-stessi-15",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Quale domanda chiarisce la visione personale o aziendale?",
+      "opzioni": [
+        "«Perché lo faccio e come voglio essere riconosciuto?»",
+        "«Quanti prodotti sono rimasti a fine mese?»",
+        "«Quali scadenze devo pagare questa settimana?»"
+      ],
+      "corretta": 0,
+      "spiegazione": "La visione riguarda identità, riconoscibilità e senso del lavoro."
+    },
+    {
+      "id": "se-stessi-16",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Che cosa sono i valori rispetto a visione e missione?",
+      "opzioni": [
+        "Le tappe annuali del piano operativo.",
+        "I principi guida che non si è disposti a sacrificare.",
+        "Le preferenze d’acquisto della clientela."
+      ],
+      "corretta": 1,
+      "spiegazione": "I valori orientano e rendono riconoscibili le proprie scelte."
+    },
+    {
+      "id": "se-stessi-17",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Che cosa rappresenta la missione?",
+      "opzioni": [
+        "L’elenco delle risorse disponibili.",
+        "Lo scopo fondamentale e il contributo dell’organizzazione.",
+        "Una misurazione del risultato di esercizio."
+      ],
+      "corretta": 1,
+      "spiegazione": "La missione indica che cosa si intende realizzare per il proprio contesto."
+    },
+    {
+      "id": "se-stessi-18",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Perché darsi un obiettivo prima di cambiare il modo di lavorare?",
+      "opzioni": [
+        "Per evitare di modificare il metodo durante il percorso.",
+        "Per verificare se il nuovo comportamento produce il risultato cercato.",
+        "Per rendere superflui gli indicatori intermedi."
+      ],
+      "corretta": 1,
+      "spiegazione": "L’obiettivo consente di distinguere un risultato cercato da uno casuale."
+    },
+    {
+      "id": "se-stessi-19",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Secondo la metafora della casa, a che cosa corrisponde l’armonia del gruppo?",
+      "opzioni": ["Alle pareti e al tetto.", "Ai pilastri.", "Alle fondamenta."],
+      "corretta": 2,
+      "spiegazione": "Il clima di gruppo sostiene atteggiamenti e competenze e si riflette nell’accoglienza."
+    },
+    {
+      "id": "se-stessi-20",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Un collega è molto scrupoloso in un compito che richiede precisione. Quale conclusione è più completa?",
+      "opzioni": [
+        "Il tratto caratteriale è irrilevante se il collega è preparato.",
+        "La scrupolosità garantisce successo in qualsiasi ruolo.",
+        "Il tratto è utile qui e può pesare in modo diverso altrove."
+      ],
+      "corretta": 2,
+      "spiegazione": "Il valore di una caratteristica dipende dal compito e dal contesto."
+    },
+    {
+      "id": "se-stessi-21",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Perché conoscere una propria convinzione fissa è utile?",
+      "opzioni": [
+        "Per dimostrare che gli altri devono cambiare per primi.",
+        "Per distinguere un limite reale da una resistenza al cambiamento.",
+        "Per poterla mantenere in tutte le circostanze."
+      ],
+      "corretta": 1,
+      "spiegazione": "Riconoscere il proprio schema permette di verificare se si può agire diversamente."
+    },
+    {
+      "id": "con-altri-01",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Qual è una domanda aperta utile per capire le aspettative?",
+      "opzioni": [
+        "«Quante confezioni le servono?»",
+        "«Che cosa spera di ottenere?»",
+        "«Ha già usato questo prodotto?»"
+      ],
+      "corretta": 1,
+      "spiegazione": "Una domanda aperta invita la persona a descrivere aspettative ed esperienza."
+    },
+    {
+      "id": "con-altri-02",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Quale domanda è chiusa pur senza risposta sì o no?",
+      "opzioni": ["«Che cosa la preoccupa?»", "«Come si è trovato?»", "«Quante volte l’ha usato?»"],
+      "corretta": 2,
+      "spiegazione": "Una risposta numerica delimitata è tipica di una domanda chiusa."
+    },
+    {
+      "id": "con-altri-03",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Quando è particolarmente utile una domanda chiusa?",
+      "opzioni": [
+        "Quando si vuole far emergere il vissuto del cliente.",
+        "Quando si cercano aspettative ancora non espresse.",
+        "Quando serve verificare un dato preciso."
+      ],
+      "corretta": 2,
+      "spiegazione": "La domanda chiusa raccoglie un’informazione circoscritta."
+    },
+    {
+      "id": "con-altri-04",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Che effetto può avere una sequenza di sole domande chiuse?",
+      "opzioni": [
+        "Eliminare la necessità di osservare il non verbale.",
+        "Far emergere più facilmente le motivazioni personali.",
+        "Far percepire la conversazione come un interrogatorio."
+      ],
+      "corretta": 2,
+      "spiegazione": "La sequenza lascia poco spazio alla persona per raccontarsi."
+    },
+    {
+      "id": "con-altri-05",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Come si costruisce una domanda successiva che dimostri ascolto?",
+      "opzioni": [
+        "Riprendendo un elemento della risposta appena ricevuta.",
+        "Passando alla prossima domanda di una lista fissa.",
+        "Riformulando la stessa richiesta con parole tecniche."
+      ],
+      "corretta": 0,
+      "spiegazione": "Collegare domanda e risposta mantiene il filo della conversazione."
+    },
+    {
+      "id": "con-altri-06",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Quale elemento appartiene al paraverbale?",
+      "opzioni": [
+        "La postura della persona.",
+        "Il tono con cui si pronuncia una frase.",
+        "Le parole della frase."
+      ],
+      "corretta": 1,
+      "spiegazione": "Il paraverbale riguarda come si parla, per esempio tono e ritmo."
+    },
+    {
+      "id": "con-altri-07",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Quale segnale appartiene al non verbale?",
+      "opzioni": [
+        "Il significato letterale della frase.",
+        "La direzione dello sguardo.",
+        "Il volume della voce."
+      ],
+      "corretta": 1,
+      "spiegazione": "Sguardo, gesti e postura comunicano anche senza parole."
+    },
+    {
+      "id": "con-altri-08",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Che cosa significa parafrasare durante l’ascolto?",
+      "opzioni": [
+        "Sostituire il racconto del cliente con un parere tecnico.",
+        "Restituire con parole proprie il senso di quanto capito e verificarlo.",
+        "Ripetere esattamente tutte le parole della persona."
+      ],
+      "corretta": 1,
+      "spiegazione": "La parafrasi permette al cliente di confermare o correggere la propria comprensione."
+    },
+    {
+      "id": "con-altri-09",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Che cosa esprime meglio l’empatia?",
+      "opzioni": [
+        "Condividere necessariamente la sua conclusione.",
+        "Riconoscere come la situazione appare alla persona che la racconta.",
+        "Risolvere subito il problema interrompendo il racconto."
+      ],
+      "corretta": 1,
+      "spiegazione": "L’empatia parte dalla comprensione del punto di vista della persona."
+    },
+    {
+      "id": "con-altri-10",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Se vuoi essere ascoltato, che cosa consigliano gli appunti?",
+      "opzioni": [
+        "Presentare due alternative prima di ascoltare.",
+        "Dimostrare subito tutta la propria competenza.",
+        "Iniziare ascoltando l’altra persona."
+      ],
+      "corretta": 2,
+      "spiegazione": "Ascoltare per primi crea le condizioni per un dialogo."
+    },
+    {
+      "id": "con-altri-11",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Quale formulazione mette il soggetto al centro?",
+      "opzioni": [
+        "«Questa formulazione è disponibile in due formati.»",
+        "«Il prodotto ha una composizione innovativa.»",
+        "«Come vorrebbe sentirsi quando riprende le sue attività?»"
+      ],
+      "corretta": 2,
+      "spiegazione": "La prima descrive una situazione dal punto di vista della persona."
+    },
+    {
+      "id": "con-altri-12",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Come si accoglie un cliente già conosciuto secondo gli esempi del corso?",
+      "opzioni": [
+        "Con «Prego» e lo sguardo sullo schermo.",
+        "Con un saluto diretto e una domanda su come sta.",
+        "Con una richiesta immediata della ricetta."
+      ],
+      "corretta": 1,
+      "spiegazione": "Il saluto personale mostra che l’attenzione va alla persona."
+    },
+    {
+      "id": "con-altri-13",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Che cosa comunica tenere lo sguardo rivolto al cliente anche quando porge la ricetta?",
+      "opzioni": [
+        "Che si sta accelerando il servizio.",
+        "Che la persona resta al centro dell’incontro.",
+        "Che la ricetta verrà interpretata senza verifiche."
+      ],
+      "corretta": 1,
+      "spiegazione": "Il documento è importante, ma l’attenzione relazionale resta sul cliente."
+    },
+    {
+      "id": "con-altri-14",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Un cliente muove un’obiezione prima della proposta. Qual è il primo passo utile?",
+      "opzioni": [
+        "Confutare l’obiezione punto per punto.",
+        "Presentare subito un’alternativa più economica.",
+        "Fargli una domanda per capire che cosa lo frena."
+      ],
+      "corretta": 2,
+      "spiegazione": "Una domanda aiuta a capire se il nodo è sforzo, rischio, costo o beneficio."
+    },
+    {
+      "id": "con-altri-15",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Come si adatta il linguaggio a una persona senza conoscenze tecniche?",
+      "opzioni": [
+        "Con risposte brevi prive di spiegazione.",
+        "Con termini comprensibili e una verifica di ciò che ha capito.",
+        "Con la descrizione specialistica usata tra colleghi."
+      ],
+      "corretta": 1,
+      "spiegazione": "Chiarezza e riscontro consentono al cliente di usare le informazioni."
+    },
+    {
+      "id": "con-altri-16",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Un cliente racconta un’esperienza negativa e si ferma a metà. Come rispondi?",
+      "opzioni": [
+        "Lo interrompi per chiarire la procedura.",
+        "Gli proponi un prodotto mentre parla.",
+        "Lo inviti a completare e poi riassumi ciò che hai capito."
+      ],
+      "corretta": 2,
+      "spiegazione": "Lasciar concludere il racconto riduce il rischio di rispondere al problema sbagliato."
+    },
+    {
+      "id": "con-altri-17",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Che cosa si intende per essere interessati anziché interessanti?",
+      "opzioni": [
+        "Elencare più caratteristiche del servizio.",
+        "Impostare un racconto più brillante su di sé.",
+        "Dare spazio alla persona e alla sua esperienza."
+      ],
+      "corretta": 2,
+      "spiegazione": "L’interesse per l’altro emerge da ascolto, domande e riscontri."
+    },
+    {
+      "id": "con-altri-18",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Come va interpretata la comunicazione non verbale in un dialogo?",
+      "opzioni": [
+        "Come un indizio da leggere nel contesto e, se utile, verificare.",
+        "Come una prova certa delle intenzioni.",
+        "Come un sostituto delle domande aperte."
+      ],
+      "corretta": 0,
+      "spiegazione": "I segnali aiutano a formulare domande, ma il loro significato va verificato."
+    },
+    {
+      "id": "con-altri-19",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Che cosa si chiede per ottenere un riscontro sulla spiegazione?",
+      "opzioni": [
+        "«È stato chiaro, vero?»",
+        "«Come userà questa informazione nella sua situazione?»",
+        "«Posso passare al prossimo cliente?»"
+      ],
+      "corretta": 1,
+      "spiegazione": "Un riscontro concreto permette di vedere che cosa la persona ha realmente compreso."
+    },
+    {
+      "id": "con-altri-20",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "La persona dice «mi serve in fretta» e guarda l’orologio. Quale risposta mostra ascolto?",
+      "opzioni": [
+        "Ripetere l’elenco dei prodotti disponibili.",
+        "Assumere che cerchi necessariamente il prodotto meno caro.",
+        "Riconoscere il vincolo di tempo e chiedere che cosa deve riuscire a fare."
+      ],
+      "corretta": 2,
+      "spiegazione": "Parole e segnali aiutano a rilevare un vincolo che vale la pena chiarire."
+    },
+    {
+      "id": "vendita-01",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Qual è la vendita più faticosa secondo gli appunti?",
+      "opzioni": [
+        "Quella basata su un consiglio già ragionato.",
+        "Quella preparata attraverso domande.",
+        "Quella improvvisata."
+      ],
+      "corretta": 2,
+      "spiegazione": "La preparazione consente di orientare la proposta sui bisogni."
+    },
+    {
+      "id": "vendita-02",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Come si aiuta un cliente razionale ma disinformato?",
+      "opzioni": [
+        "Limitandosi al prezzo senza spiegare l’uso.",
+        "Spiegando in modo semplice e sicuro come si usa il prodotto.",
+        "Usando gergo tecnico per dimostrare competenza."
+      ],
+      "corretta": 1,
+      "spiegazione": "Il cliente ha bisogno di capire l’uso e percepire affidabilità."
+    },
+    {
+      "id": "vendita-03",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Quale è un esempio di bisogno implicito?",
+      "opzioni": [
+        "Chiedere il prodotto scritto sulla ricetta.",
+        "Temere che un disturbo comprometta un impegno importante.",
+        "Indicare il formato di un prodotto già scelto."
+      ],
+      "corretta": 1,
+      "spiegazione": "Il bisogno implicito riguarda l’impatto concreto nella vita della persona."
+    },
+    {
+      "id": "vendita-04",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Quali elementi compongono l’esperienza d’acquisto secondo il corso?",
+      "opzioni": [
+        "Prezzo, sconto e fattura.",
+        "Accoglienza, inventario e promozione.",
+        "Bisogno, prodotto ed emozione."
+      ],
+      "corretta": 2,
+      "spiegazione": "L’esperienza include sia la soluzione pratica sia come la persona la vive."
+    },
+    {
+      "id": "vendita-05",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Quale sequenza riprende le cinque A della vendita?",
+      "opzioni": [
+        "Ascoltare, acquistare, accogliere, argomentare, arrivederci.",
+        "Accogliere, argomentare, ascoltare, acquisto, arrivederci.",
+        "Accogliere, ascoltare, argomentare, acquisto, arrivederci."
+      ],
+      "corretta": 2,
+      "spiegazione": "La proposta si argomenta dopo l’ascolto e il dialogo prosegue fino al congedo."
+    },
+    {
+      "id": "vendita-06",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Quale comportamento appartiene all’argomentazione?",
+      "opzioni": [
+        "Iniziare con lo sguardo e il saluto.",
+        "Chiedere un riscontro alla visita successiva.",
+        "Presentare con chiarezza una proposta e il beneficio per la persona."
+      ],
+      "corretta": 2,
+      "spiegazione": "L’argomentazione connette la soluzione al bisogno emerso."
+    },
+    {
+      "id": "vendita-07",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Quale chiusura è più coerente con il follow-up?",
+      "opzioni": [
+        "Chiedere soltanto «Le serve altro?».",
+        "Concludere appena terminato il pagamento.",
+        "Invitare la persona a tornare e riferire come è andata."
+      ],
+      "corretta": 2,
+      "spiegazione": "Il follow-up apre uno spazio per verificare l’esito del consiglio."
+    },
+    {
+      "id": "vendita-08",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Che cosa distingue una proposta utile dal semplice porgere un prodotto?",
+      "opzioni": [
+        "È accompagnata da uno sconto più elevato.",
+        "È riferita a un bisogno compreso attraverso il dialogo.",
+        "È accompagnata da una spiegazione tecnica più lunga."
+      ],
+      "corretta": 1,
+      "spiegazione": "Proporre richiede ascolto e un collegamento esplicito al bisogno."
+    },
+    {
+      "id": "vendita-09",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Che cosa caratterizza il cross-selling inteso in senso professionale?",
+      "opzioni": [
+        "Aggiungere sempre un articolo a prezzo pieno.",
+        "Completare la risposta con un elemento pertinente a un bisogno reale.",
+        "Suggerire l’articolo che ha la scorta più alta."
+      ],
+      "corretta": 1,
+      "spiegazione": "Il valore del consiglio complementare dipende dalla sua pertinenza."
+    },
+    {
+      "id": "vendita-10",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Perché una proposta complementare può essere utile anche senza vendita immediata?",
+      "opzioni": [
+        "Fa conoscere una soluzione che il cliente può ricordare quando ne avrà bisogno.",
+        "Consente di contabilizzare un ricavo futuro.",
+        "Elimina le obiezioni al prossimo acquisto."
+      ],
+      "corretta": 0,
+      "spiegazione": "Il cliente acquisisce un’opzione e ricorda la capacità propositiva del farmacista."
+    },
+    {
+      "id": "vendita-11",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Quale esempio esprime un beneficio, anziché un vantaggio generico del prodotto?",
+      "opzioni": [
+        "«Può riprendere il suo lavoro senza temere di ungere i fogli.»",
+        "«La crema si assorbe rapidamente.»",
+        "«La crema contiene questo ingrediente.»"
+      ],
+      "corretta": 0,
+      "spiegazione": "Il beneficio adatta la funzione all’esigenza concreta della persona."
+    },
+    {
+      "id": "vendita-12",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Quali valutazioni anticipare nella mente del cliente quando si formula una proposta?",
+      "opzioni": [
+        "Sforzo, rischio e beneficio atteso.",
+        "Esposizione, prezzo all’ingrosso e sconto del fornitore.",
+        "Costi fissi, rotazione e giacenza."
+      ],
+      "corretta": 0,
+      "spiegazione": "La persona si chiede quale impegno richiede la proposta, se è affidabile e se ne vale la pena."
+    },
+    {
+      "id": "vendita-13",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Perché evitare due alternative esposte contemporaneamente sul banco quando si cambia proposta?",
+      "opzioni": [
+        "Per ridurre la confusione sul consiglio che si sta dando.",
+        "Per vincolare il cliente alla scelta iniziale.",
+        "Per evitare di fornire qualunque alternativa."
+      ],
+      "corretta": 0,
+      "spiegazione": "Una proposta alla volta chiarisce il ragionamento."
+    },
+    {
+      "id": "vendita-14",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Quando ha senso coinvolgere un collega specializzato?",
+      "opzioni": [
+        "Quando serve aggiungere un prodotto anche se non pertinente.",
+        "Solo quando il cliente ha rifiutato ogni proposta.",
+        "Quando la sua competenza aiuta a rispondere meglio al bisogno."
+      ],
+      "corretta": 2,
+      "spiegazione": "La collaborazione può aumentare la qualità della risposta."
+    },
+    {
+      "id": "vendita-15",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Chi conserva l’ultima decisione in una vendita?",
+      "opzioni": ["Il cliente.", "Il responsabile del reparto.", "Chi ha formulato il consiglio."],
+      "corretta": 0,
+      "spiegazione": "La proposta lascia libera la persona di scegliere."
+    },
+    {
+      "id": "vendita-16",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Un cliente entra con una ricetta. Quale strategia fa emergere un bisogno ulteriore senza presumere che esista?",
+      "opzioni": [
+        "Ascoltare e fare una domanda aperta pertinente alla sua situazione.",
+        "Dedurre le aspettative dal solo prodotto prescritto.",
+        "Aggiungere subito l’abbinamento più venduto."
+      ],
+      "corretta": 0,
+      "spiegazione": "La ricetta informa sull’esplicito, il dialogo può far emergere l’implicito."
+    },
+    {
+      "id": "vendita-17",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Quale ordine segue il consiglio centrato sulla persona?",
+      "opzioni": [
+        "Proporre, elencare gli ingredienti e poi cercare il bisogno.",
+        "Parlare del prezzo, presentare due prodotti e chiudere appena sceglie.",
+        "Percepire il bisogno, condividere la comprensione, proporre e chiedere un riscontro."
+      ],
+      "corretta": 2,
+      "spiegazione": "La proposta viene dopo aver compreso il bisogno e il riscontro chiude il cerchio."
+    },
+    {
+      "id": "vendita-18",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "In che modo il consiglio complementare può differenziare una farmacia?",
+      "opzioni": [
+        "Rendendo identico ogni consiglio per clienti simili.",
+        "Concentrando l’attenzione su articoli che il concorrente non espone.",
+        "Facendola riconoscere per pertinenza e continuità del consiglio."
+      ],
+      "corretta": 2,
+      "spiegazione": "Una proposta motivata e utile rafforza la fiducia professionale."
+    },
+    {
+      "id": "vendita-19",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Quale qualità rende sostenibile una proposta al banco secondo gli appunti?",
+      "opzioni": [
+        "Saperla memorizzare senza adattarla al caso.",
+        "Credere nella sua utilità e saperla spiegare al cliente.",
+        "Disporre di un’offerta valida solo quel giorno."
+      ],
+      "corretta": 1,
+      "spiegazione": "La credibilità dipende anche dalla convinzione e dalla comprensione del consiglio."
+    },
+    {
+      "id": "vendita-20",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Perché preparare protocolli di consiglio?",
+      "opzioni": [
+        "Per ripetere la stessa frase a chiunque.",
+        "Per sostituire l’ascolto con condizioni fisse.",
+        "Per rendere più fluide le conversazioni e ricordare le informazioni pertinenti."
+      ],
+      "corretta": 2,
+      "spiegazione": "La preparazione aiuta a orientarsi e lascia spazio alla personalizzazione."
+    },
+    {
+      "id": "marketing-01",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Quali domande di fondo guidano il marketing secondo il corso?",
+      "opzioni": [
+        "Cosa esporre, quanto scontare e quando chiudere.",
+        "A chi rivolgersi, cosa offrire e come farlo.",
+        "Quanto comprare, da quale fornitore e con quale scadenza."
+      ],
+      "corretta": 1,
+      "spiegazione": "Le tre domande collegano target, offerta e modalità di raggiungimento."
+    },
+    {
+      "id": "marketing-02",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Che cosa distingue prezzo e valore?",
+      "opzioni": [
+        "Il prezzo è richiesto dalla farmacia, il valore è percepito dal cliente.",
+        "Il prezzo è deciso dal cliente, il valore è riportato sulla fattura.",
+        "Il prezzo è soggettivo, il valore coincide con il costo d’acquisto."
+      ],
+      "corretta": 0,
+      "spiegazione": "Il cliente valuta quanto è utile l’offerta per sé, anche a parità di prezzo."
+    },
+    {
+      "id": "marketing-03",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Come può il marketing migliorare la percezione di valore?",
+      "opzioni": [
+        "Collegando offerta, esperienza e comunicazione alle esigenze del cliente.",
+        "Concentrandosi esclusivamente sulle caratteristiche tecniche.",
+        "Aumentando sempre il prezzo a listino."
+      ],
+      "corretta": 0,
+      "spiegazione": "La percezione migliora quando il cliente riconosce un beneficio che gli interessa."
+    },
+    {
+      "id": "marketing-04",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Che cosa definisce il target?",
+      "opzioni": [
+        "I clienti che l’impresa intende raggiungere con l’offerta.",
+        "Tutte le imprese concorrenti della zona.",
+        "Il totale delle persone servite in un anno."
+      ],
+      "corretta": 0,
+      "spiegazione": "Il target è il segmento-obiettivo, non il conteggio complessivo dei clienti."
+    },
+    {
+      "id": "marketing-05",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Che cosa fa scattare il passaparola nel modello delle aspettative?",
+      "opzioni": [
+        "Una risposta sotto le aspettative compensata da un volantino.",
+        "Un’esperienza che supera positivamente le aspettative.",
+        "Una risposta esattamente uguale a quella prevista."
+      ],
+      "corretta": 1,
+      "spiegazione": "La sorpresa positiva induce il cliente meravigliato a raccontarla."
+    },
+    {
+      "id": "marketing-06",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Chi è il cliente mercenario nel modello del corso?",
+      "opzioni": [
+        "Chi torna dopo un beneficio vissuto oltre le attese.",
+        "Chi sceglie soprattutto la convenienza ed è pronto a cambiare per un prezzo migliore.",
+        "Chi si riconosce nei valori della farmacia."
+      ],
+      "corretta": 1,
+      "spiegazione": "Il legame con la farmacia resta fragile se è basato soprattutto sul prezzo."
+    },
+    {
+      "id": "marketing-07",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Come si distingue la fedeltà dall’abitudine?",
+      "opzioni": [
+        "La fedeltà si misura contando gli ingressi senza conoscere i motivi.",
+        "L’abitudine dipende sempre da un’emozione più intensa della fedeltà.",
+        "La fedeltà coinvolge fiducia, valori o esperienza coerente."
+      ],
+      "corretta": 2,
+      "spiegazione": "La frequenza da sola non dice perché una persona ritorna."
+    },
+    {
+      "id": "marketing-08",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "La fidelity card aumenta o diminuisce il lavoro del farmacista nel modello descritto?",
+      "opzioni": [
+        "Lo aumenta, perché i dati vanno letti e trasformati in iniziative utili.",
+        "È irrilevante perché ha soltanto una funzione di pagamento.",
+        "Lo diminuisce, perché sostituisce il lavoro di comprensione del cliente."
+      ],
+      "corretta": 0,
+      "spiegazione": "La carta è un mezzo di conoscenza e richiede lavoro per produrre valore."
+    },
+    {
+      "id": "marketing-09",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "A che cosa servono sondaggi e profilazione secondo la dispensa?",
+      "opzioni": [
+        "A misurare soltanto quanto tempo dura una transazione.",
+        "A capire bisogni, aspettative e ragioni della scelta della farmacia.",
+        "A confermare automaticamente le ipotesi del titolare."
+      ],
+      "corretta": 1,
+      "spiegazione": "I riscontri diretti aiutano a progettare un’offerta aderente alla clientela."
+    },
+    {
+      "id": "marketing-10",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Secondo la lezione sull’esperienza, chi può essere concorrente della farmacia?",
+      "opzioni": [
+        "Solo la farmacia più vicina.",
+        "Anche chi soddisfa la stessa esigenza con un’esperienza diversa.",
+        "Chi compra dagli stessi fornitori, indipendentemente dalla clientela."
+      ],
+      "corretta": 1,
+      "spiegazione": "La concorrenza si valuta dal punto di vista della scelta del cliente."
+    },
+    {
+      "id": "marketing-11",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Perché copiare un concorrente può indebolire l’identità?",
+      "opzioni": [
+        "Perché impedisce qualunque confronto di mercato.",
+        "Perché rende automaticamente più bassi i margini unitari.",
+        "Perché riduce le ragioni distintive per cui il cliente potrebbe scegliere la farmacia."
+      ],
+      "corretta": 2,
+      "spiegazione": "Studiare il concorrente aiuta, replicarne le scelte non costruisce una propria identità."
+    },
+    {
+      "id": "marketing-12",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Secondo il corso, quali due elementi alimentano l’attrazione in farmacia?",
+      "opzioni": [
+        "Assistenza e sconto permanente.",
+        "Assortimento e sola pubblicità.",
+        "Assortimento e assistenza."
+      ],
+      "corretta": 2,
+      "spiegazione": "L’attrazione unisce disponibilità di soluzioni e qualità del supporto."
+    },
+    {
+      "id": "marketing-13",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Quale esempio rende un servizio più comprensibile al pubblico?",
+      "opzioni": [
+        "Rimandare sempre a chi ne conosce già il significato.",
+        "Esporre soltanto il suo nome tecnico.",
+        "Spiegare in parole comuni per quale esigenza può essere utile."
+      ],
+      "corretta": 2,
+      "spiegazione": "La comunicazione parla al cliente quando si collega al suo bisogno."
+    },
+    {
+      "id": "marketing-14",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Perché il clima del team è rilevante anche per il marketing?",
+      "opzioni": [
+        "Perché sostituisce la progettazione dell’offerta.",
+        "Perché contribuisce all’esperienza che il cliente percepisce.",
+        "Perché riguarda solo i turni interni."
+      ],
+      "corretta": 1,
+      "spiegazione": "Le relazioni nel gruppo si riflettono sul modo di accogliere e assistere."
+    },
+    {
+      "id": "marketing-15",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Quali elementi sostengono la fedeltà secondo la lezione?",
+      "opzioni": [
+        "Connessione emotiva, valori condivisi ed esperienza coerente.",
+        "Numero di transazioni, sconto e costo del prodotto.",
+        "Distanza, orari e dimensione del magazzino."
+      ],
+      "corretta": 0,
+      "spiegazione": "Conta anche la coerenza tra promessa, contatto umano e percezione del cliente."
+    },
+    {
+      "id": "marketing-16",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Come si può valorizzare l’offerta di una farmacia rispetto ai venditori online?",
+      "opzioni": [
+        "Imitando sistematicamente il prezzo più basso.",
+        "Evidenziando consiglio, assistenza e benefici riconoscibili.",
+        "Riducendo tutte le proposte a una scheda prodotto standard."
+      ],
+      "corretta": 1,
+      "spiegazione": "Il valore percepito comprende ciò che l’esperienza e la relazione aggiungono al prodotto."
+    },
+    {
+      "id": "marketing-17",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Quale è la domanda distintiva più importante nella lista sui clienti?",
+      "opzioni": [
+        "«Perché dovrebbe scegliere proprio noi?»",
+        "«Quanti metri quadrati abbiamo?»",
+        "«Quante volte cambiamo vetrina?»"
+      ],
+      "corretta": 0,
+      "spiegazione": "La domanda rende esplicita la ragione per cui l’offerta si distingue."
+    },
+    {
+      "id": "marketing-18",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Perché si distingue tra cliente con ricetta, cliente self e cliente in consulenza?",
+      "opzioni": [
+        "Per organizzare accoglienza, spazi e modalità di servizio coerenti con percorsi diversi.",
+        "Per proporre soltanto al cliente con ricetta.",
+        "Per dare a tutti lo stesso percorso indipendentemente dall’esigenza."
+      ],
+      "corretta": 0,
+      "spiegazione": "Il tipo di visita orienta i punti di contatto e il supporto più utile."
+    },
+    {
+      "id": "marketing-19",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Nella scala del valore discussa nel corso, che cosa caratterizza un’esperienza?",
+      "opzioni": [
+        "La combinazione di offerta e coinvolgimento personale, anche emotivo.",
+        "L’acquisto motivato soltanto dal costo unitario.",
+        "La sola standardizzazione di un bene scambiato sul mercato."
+      ],
+      "corretta": 0,
+      "spiegazione": "L’esperienza integra il bene o servizio con ciò che il cliente vive."
+    },
+    {
+      "id": "marketing-20",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Secondo gli appunti, quale funzione ha la ragione rispetto alle spinte emotive o impulsive d’acquisto?",
+      "opzioni": [
+        "È sempre l’unico fattore che avvia l’acquisto.",
+        "Impedisce che si scelga in base alla fiducia.",
+        "Può intervenire per argomentare o razionalizzare una scelta anche emotiva."
+      ],
+      "corretta": 2,
+      "spiegazione": "È la prospettiva illustrata nella lezione, non una regola universale sulla decisione."
+    },
+    {
+      "id": "gestionale-01",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Che differenza c’è tra costo d’esercizio e investimento?",
+      "opzioni": [
+        "Il primo genera un credito, il secondo sempre un ricavo immediato.",
+        "Il primo riguarda risorse impiegate nell’esercizio, il secondo beni a utilità pluriennale.",
+        "Il primo si paga sempre subito, il secondo sempre a rate."
+      ],
+      "corretta": 1,
+      "spiegazione": "Conta l’orizzonte di utilizzo della risorsa, non il modo in cui è pagata."
+    },
+    {
+      "id": "gestionale-02",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Qual è un esempio di investimento strutturale?",
+      "opzioni": [
+        "Pagare gli stipendi del mese.",
+        "Pagare l’affitto mensile del locale.",
+        "Acquistare un impianto automatizzato per il magazzino."
+      ],
+      "corretta": 2,
+      "spiegazione": "L’impianto presta utilità per più esercizi."
+    },
+    {
+      "id": "gestionale-03",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Che cosa misura il risultato d’esercizio?",
+      "opzioni": [
+        "La differenza economica tra ricavi e costi del periodo.",
+        "La differenza tra denaro in banca a inizio e fine anno.",
+        "La somma dei crediti e dei debiti ancora aperti."
+      ],
+      "corretta": 0,
+      "spiegazione": "L’utile o la perdita misura il risultato economico del periodo."
+    },
+    {
+      "id": "gestionale-04",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Qual è la definizione più completa di cash flow del periodo?",
+      "opzioni": [
+        "Saldo dei movimenti monetari in entrata e in uscita nel periodo.",
+        "Somma dei soli ricavi fatturati e non incassati.",
+        "Utile risultante dal conto economico."
+      ],
+      "corretta": 0,
+      "spiegazione": "Il flusso di cassa riguarda incassi e pagamenti effettivi."
+    },
+    {
+      "id": "gestionale-05",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Quando può crescere l’utile mentre diminuisce la liquidità?",
+      "opzioni": [
+        "Mai: ogni euro di utile genera sempre un euro di cassa nello stesso momento.",
+        "Quando incassi rinviati o maggiori uscite assorbono più cassa di quella generata.",
+        "Solo quando si abbassa l’aliquota IVA."
+      ],
+      "corretta": 1,
+      "spiegazione": "Utile e cassa hanno logiche diverse e il segno del loro movimento non è automaticamente uguale."
+    },
+    {
+      "id": "gestionale-06",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Che effetto ha sulla cassa un prelievo effettuato dal titolare?",
+      "opzioni": [
+        "Aumenta le uscite monetarie.",
+        "Diminuisce le uscite di pari importo.",
+        "Aumenta le entrate monetarie."
+      ],
+      "corretta": 0,
+      "spiegazione": "Il prelievo comporta un deflusso anche se non è un costo operativo ordinario."
+    },
+    {
+      "id": "gestionale-07",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Mantenere 1.000 euro nel registratore di cassa costituisce che cosa in termini di impieghi e fonti?",
+      "opzioni": [
+        "Un impiego, nella forma di disponibilità liquida.",
+        "Un ricavo, perché il denaro è a disposizione.",
+        "Una fonte, perché origina un finanziamento."
+      ],
+      "corretta": 0,
+      "spiegazione": "La giacenza di cassa è una destinazione delle risorse."
+    },
+    {
+      "id": "gestionale-08",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Che cosa distingue finanziamento e investimento?",
+      "opzioni": [
+        "L’investimento procura risorse, il finanziamento le immobilizza.",
+        "Sono due modi per rilevare un ricavo di vendita.",
+        "Il finanziamento procura risorse monetarie, l’investimento le impiega."
+      ],
+      "corretta": 2,
+      "spiegazione": "Fonte e impiego sono due momenti diversi della gestione finanziaria."
+    },
+    {
+      "id": "gestionale-09",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "A cosa serve l’ammortamento?",
+      "opzioni": [
+        "A trasformare un debito in liquidità disponibile.",
+        "A registrare ogni mese un nuovo pagamento al fornitore.",
+        "A ripartire il costo di un bene pluriennale sui periodi di utilizzo."
+      ],
+      "corretta": 2,
+      "spiegazione": "L’ammortamento è una ripartizione contabile del costo."
+    },
+    {
+      "id": "gestionale-10",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "A cosa serve un accantonamento a fondo rischi e oneri?",
+      "opzioni": [
+        "A ridurre la giacenza fisica delle merci.",
+        "A determinare lo sconto commerciale da applicare alla clientela.",
+        "A rilevare in bilancio un onere o rischio futuro secondo le condizioni applicabili."
+      ],
+      "corretta": 2,
+      "spiegazione": "L’accantonamento riguarda oneri e rischi futuri, non la movimentazione del magazzino."
+    },
+    {
+      "id": "gestionale-11",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Quale prospetto del bilancio confronta ricavi e costi?",
+      "opzioni": ["Lo stato patrimoniale.", "Il conto economico.", "L’inventario fisico."],
+      "corretta": 1,
+      "spiegazione": "Il conto economico determina utile o perdita dell’esercizio."
+    },
+    {
+      "id": "gestionale-12",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Che cosa espone lo stato patrimoniale?",
+      "opzioni": [
+        "Attività, passività e patrimonio netto a una data.",
+        "Solo i ricavi e i costi operativi dell’anno.",
+        "Solo le entrate e uscite del mese."
+      ],
+      "corretta": 0,
+      "spiegazione": "Rappresenta le consistenze patrimoniali a una data specifica."
+    },
+    {
+      "id": "gestionale-13",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Qual è la differenza fra bilancio a consuntivo e controllo di gestione?",
+      "opzioni": [
+        "Entrambi consistono nel calcolo annuale delle imposte.",
+        "Il bilancio sintetizza il passato, il controllo usa dati operativi per orientare e correggere le decisioni.",
+        "Il bilancio prevede la cassa futura, il controllo registra soltanto acquisti e vendite."
+      ],
+      "corretta": 1,
+      "spiegazione": "Il controllo misura risultati e sostiene decisioni in corso d’anno."
+    },
+    {
+      "id": "gestionale-14",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "A che cosa serve l’analisi di bilancio?",
+      "opzioni": [
+        "A prevedere con certezza le vendite future.",
+        "A eseguire materialmente l’inventario.",
+        "A leggere capacità economica, finanziaria e patrimoniale nel tempo o rispetto ai concorrenti."
+      ],
+      "corretta": 2,
+      "spiegazione": "L’analisi interpreta bilanci e confronti, non sostituisce la programmazione."
+    },
+    {
+      "id": "gestionale-15",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Che cosa rappresenta un credito verso un cliente?",
+      "opzioni": [
+        "Un importo da incassare.",
+        "Un costo già pagato.",
+        "Un importo da pagare al cliente."
+      ],
+      "corretta": 0,
+      "spiegazione": "Il credito è una posizione finanziaria aperta a favore dell’azienda."
+    },
+    {
+      "id": "gestionale-16",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Qual è la formula del margine unitario in euro?",
+      "opzioni": [
+        "Prezzo di vendita IVA inclusa meno rimanenze finali.",
+        "Prezzo di vendita netto IVA meno costo d’acquisto netto IVA.",
+        "Prezzo di vendita netto IVA diviso costo d’acquisto netto IVA."
+      ],
+      "corretta": 1,
+      "spiegazione": "Il margine unitario è una differenza espressa in euro."
+    },
+    {
+      "id": "gestionale-17",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Qual è la formula del margine percentuale?",
+      "opzioni": [
+        "Costo d’acquisto diviso per prezzo di vendita, per 100.",
+        "Differenza fra prezzo e costo divisa per il costo d’acquisto, per 100.",
+        "Differenza fra prezzo e costo divisa per il prezzo di vendita, per 100."
+      ],
+      "corretta": 2,
+      "spiegazione": "Il denominatore del margine è il prezzo di vendita netto IVA."
+    },
+    {
+      "id": "gestionale-18",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Qual è la formula del ricarico percentuale?",
+      "opzioni": [
+        "Differenza fra prezzo e costo divisa per il costo d’acquisto, per 100.",
+        "Prezzo di vendita diviso per costo d’acquisto, per 100.",
+        "Differenza fra prezzo e costo divisa per il prezzo di vendita, per 100."
+      ],
+      "corretta": 0,
+      "spiegazione": "Il ricarico misura l’incremento rispetto al costo d’acquisto."
+    },
+    {
+      "id": "gestionale-19",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Se prezzo di vendita e costo sono positivi e il prezzo supera il costo, che relazione c’è fra margine e ricarico percentuali?",
+      "opzioni": [
+        "Sono uguali perché il numeratore è uguale.",
+        "Il ricarico è maggiore perché divide la differenza per il costo, più basso del prezzo.",
+        "Il margine è maggiore perché divide per il prezzo, più alto del costo."
+      ],
+      "corretta": 1,
+      "spiegazione": "Con un numeratore positivo, un denominatore minore produce un rapporto maggiore."
+    },
+    {
+      "id": "gestionale-20",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Perché si ragiona al netto dell’IVA nel calcolo del margine commerciale?",
+      "opzioni": [
+        "Perché l’IVA coincide con una componente del margine.",
+        "Perché l’IVA riscossa sulla vendita non è un ricavo proprio della farmacia.",
+        "Perché l’IVA è sempre uno sconto concesso dal fornitore."
+      ],
+      "corretta": 1,
+      "spiegazione": "Il confronto economico riguarda prezzo e costo netti."
+    },
+    {
+      "id": "gestionale-21",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Come si determina il costo del venduto di un periodo?",
+      "opzioni": [
+        "Acquisti più rimanenze finali meno rimanenze iniziali.",
+        "Rimanenze iniziali più acquisti meno rimanenze finali.",
+        "Ricavi meno acquisti meno rimanenze finali."
+      ],
+      "corretta": 1,
+      "spiegazione": "La merce disponibile meno quella rimasta rappresenta quella venduta."
+    },
+    {
+      "id": "gestionale-22",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Come si determina il margine globale sulle vendite di un periodo?",
+      "opzioni": [
+        "Ricavi netti meno tutti i pagamenti ai fornitori nel periodo.",
+        "Vendite lorde meno costi fissi del periodo.",
+        "Ricavi netti meno costo del venduto del periodo."
+      ],
+      "corretta": 2,
+      "spiegazione": "Il costo del venduto considera anche le variazioni delle rimanenze."
+    },
+    {
+      "id": "gestionale-23",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "A cosa serve distribuire il margine per reparto?",
+      "opzioni": [
+        "A classificare i reparti soltanto per incassi.",
+        "A ricavare automaticamente l’indice di rotazione.",
+        "A valutare il contributo di ogni reparto al margine complessivo."
+      ],
+      "corretta": 2,
+      "spiegazione": "La quota di margine aiuta a decidere dove investire spazio e attenzione."
+    },
+    {
+      "id": "gestionale-24",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Che cosa individua il punto di pareggio?",
+      "opzioni": [
+        "Il primo giorno in cui tutti i crediti sono stati incassati.",
+        "Il livello di vendita al quale ricavi totali e costi totali coincidono.",
+        "Il livello di vendita al quale ricavi e soli costi variabili coincidono."
+      ],
+      "corretta": 1,
+      "spiegazione": "Al pareggio il risultato economico dell’attività considerata è zero."
+    },
+    {
+      "id": "gestionale-25",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "A parità delle altre condizioni, che effetto ha un punto di pareggio più basso?",
+      "opzioni": [
+        "Riduce il volume necessario per coprire i costi e il rischio operativo.",
+        "Aumenta le vendite minime necessarie.",
+        "Rende automaticamente inutile controllare i costi variabili."
+      ],
+      "corretta": 0,
+      "spiegazione": "Una soglia di vendite inferiore rende più facile coprire i costi."
+    },
+    {
+      "id": "gestionale-26",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Se una promozione riduce il margine unitario, che cosa serve per conservare il margine totale?",
+      "opzioni": [
+        "Un volume di vendita maggiore, a parità delle altre condizioni.",
+        "Un volume di vendita minore, purché lo sconto sia temporaneo.",
+        "Lo stesso volume, perché il margine è indipendente dal prezzo."
+      ],
+      "corretta": 0,
+      "spiegazione": "Il margine totale dipende dal margine per unità moltiplicato per le unità vendute."
+    },
+    {
+      "id": "gestionale-27",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Come si classificano i costi fissi nel modello di pareggio?",
+      "opzioni": [
+        "Coincidono con gli acquisti di merci.",
+        "Sono indipendenti dal volume nel periodo e nell’intervallo operativo considerati.",
+        "Variano nella stessa proporzione dei prodotti venduti."
+      ],
+      "corretta": 1,
+      "spiegazione": "I costi fissi possono cambiare se cambiano orizzonte o capacità, ma non seguono ogni singola vendita."
+    },
+    {
+      "id": "gestionale-28",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Che cosa distingue innovazione di prodotto e di processo?",
+      "opzioni": [
+        "La prima riguarda soltanto la pubblicità, la seconda soltanto i prezzi.",
+        "La prima è sempre digitale, la seconda sempre manuale.",
+        "La prima riguarda l’offerta, la seconda come si produce o si eroga il servizio."
+      ],
+      "corretta": 2,
+      "spiegazione": "Nuovo servizio e nuovo modo di organizzarne l’erogazione sono cambiamenti diversi."
+    },
+    {
+      "id": "gestionale-29",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Che cosa distingue pianificazione e programmazione?",
+      "opzioni": [
+        "La pianificazione usa solo dati storici, la programmazione solo dati di bilancio.",
+        "La pianificazione è sempre mensile, la programmazione sempre pluriennale.",
+        "Obiettivi e priorità pluriennali da una parte, scelte operative e budget annuale dall’altra."
+      ],
+      "corretta": 2,
+      "spiegazione": "La programmazione rende operative le priorità di più lungo periodo."
+    },
+    {
+      "id": "gestionale-30",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Quale esempio è una risorsa intangibile?",
+      "opzioni": [
+        "Il know-how organizzativo del team.",
+        "Il macchinario acquistato.",
+        "Il denaro sul conto corrente."
+      ],
+      "corretta": 0,
+      "spiegazione": "Competenze, esperienza e organizzazione sono risorse immateriali."
+    },
+    {
+      "id": "gestionale-31",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Che cosa distingue organigramma e mansionario?",
+      "opzioni": [
+        "Il primo prevede entrate, il secondo registra le uscite.",
+        "L’organigramma rappresenta gli spazi, il mansionario le scorte.",
+        "L’organigramma rappresenta ruoli e responsabilità, il mansionario descrive ciò che il ruolo deve svolgere e apportare."
+      ],
+      "corretta": 2,
+      "spiegazione": "La struttura delle responsabilità e il contenuto del lavoro sono informazioni distinte."
+    },
+    {
+      "id": "gestionale-32",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Quanto è efficace un’attività rispetto all’obiettivo?",
+      "opzioni": [
+        "Quanto poco spende, indipendentemente dall’esito.",
+        "Quanto riesce a raggiungere il risultato programmato.",
+        "Quanti prodotti conserva in magazzino."
+      ],
+      "corretta": 1,
+      "spiegazione": "L’efficacia riguarda il raggiungimento dell’obiettivo, l’efficienza l’uso delle risorse."
+    },
+    {
+      "id": "gestionale-33",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Che cosa misura la produttività nel lessico degli appunti?",
+      "opzioni": [
+        "Il livello di soddisfazione del cliente da solo.",
+        "L’efficienza applicata alle risorse umane.",
+        "La differenza tra ricavi e costi dell’esercizio."
+      ],
+      "corretta": 1,
+      "spiegazione": "La produttività riguarda il risultato in rapporto al lavoro impiegato."
+    },
+    {
+      "id": "gestionale-34",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "A cosa serve l’inventario del magazzino?",
+      "opzioni": [
+        "A conoscere soltanto il saldo del conto corrente.",
+        "A rilevare tipologia, quantità e valore della merce presente.",
+        "A calcolare la frequenza d’ingresso della clientela."
+      ],
+      "corretta": 1,
+      "spiegazione": "L’inventario rileva le giacenze fisiche e permette confronti con il dato contabile."
+    },
+    {
+      "id": "gestionale-35",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Che cosa indica un alto indice di rotazione a parità di vendite?",
+      "opzioni": [
+        "La merce resta più a lungo e richiede più spazio.",
+        "Il margine percentuale è necessariamente elevato.",
+        "La merce permane in media meno tempo e il capitale immobilizzato può ridursi."
+      ],
+      "corretta": 2,
+      "spiegazione": "Una rotazione più rapida significa rinnovo delle giacenze più frequente."
+    },
+    {
+      "id": "gestionale-36",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Quale rischio può accompagnare una rotazione molto alta ottenuta riducendo eccessivamente le scorte?",
+      "opzioni": [
+        "Azzeramento dei costi di ordinazione.",
+        "Aumento necessario della merce invenduta.",
+        "Rotture di stock e vendite perse."
+      ],
+      "corretta": 2,
+      "spiegazione": "Una scorta molto bassa riduce il margine di sicurezza."
+    },
+    {
+      "id": "gestionale-37",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Perché valutare insieme margine e rotazione per confrontare prodotti concorrenti?",
+      "opzioni": [
+        "Un margine per pezzo inferiore può essere compensato da una rotazione più alta.",
+        "Un prodotto a margine elevato è sempre più redditizio sul periodo.",
+        "L’indice di rotazione sostituisce il costo d’acquisto nella formula del margine."
+      ],
+      "corretta": 0,
+      "spiegazione": "Conta anche quante volte lo stock genera quel margine."
+    },
+    {
+      "id": "gestionale-38",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Che cosa si intende per cannibalizzazione nell’assortimento?",
+      "opzioni": [
+        "Prodotti molto simili si sottraggono vendite presso gli stessi clienti.",
+        "Un prodotto sostituisce il fornitore nel piano degli ordini.",
+        "Il margine cresce automaticamente perché si aggiungono marchi simili."
+      ],
+      "corretta": 0,
+      "spiegazione": "Il nuovo articolo può spostare vendite esistenti senza aumentare la domanda complessiva."
+    },
+    {
+      "id": "gestionale-39",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Che cosa conviene considerare oltre allo sconto nelle decisioni di acquisto?",
+      "opzioni": [
+        "Rotazione, costo effettivo, quantità, scadenze e impatto finanziario.",
+        "Soltanto il prezzo a listino del concorrente.",
+        "Solo quanto si è acquistato nello stesso mese l’anno scorso."
+      ],
+      "corretta": 0,
+      "spiegazione": "Uno sconto nominale non basta per valutare l’effetto su margine e liquidità."
+    },
+    {
+      "id": "gestionale-40",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Che cosa indica il payback di un investimento?",
+      "opzioni": [
+        "Il prezzo di acquisto lordo del bene.",
+        "Il periodo di apertura giornaliera del reparto.",
+        "Il tempo necessario a recuperare l’esborso attraverso i flussi generati."
+      ],
+      "corretta": 2,
+      "spiegazione": "Il payback è un indicatore temporale di recupero, non il prezzo iniziale."
+    },
+    {
+      "id": "gestionale-41",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Quale aspetto va incluso nella valutazione del magazzino automatizzato?",
+      "opzioni": [
+        "Benefici operativi, finanziamento, riorganizzazione e assistenza.",
+        "Solo prezzo di listino e dimensione del robot.",
+        "Solo il tempo per installarlo."
+      ],
+      "corretta": 0,
+      "spiegazione": "La convenienza dipende da costi e benefici diretti e indiretti."
+    },
+    {
+      "id": "gestionale-42",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Come si ottiene la liquidità disponibile a fine mese in una proiezione semplificata?",
+      "opzioni": [
+        "Liquidità iniziale più entrate meno uscite.",
+        "Liquidità iniziale meno entrate più uscite.",
+        "Liquidità iniziale più ricavi meno costi contabili."
+      ],
+      "corretta": 0,
+      "spiegazione": "La proiezione segue i flussi monetari del mese."
+    },
+    {
+      "id": "gestionale-43",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Che rapporto c’è tra liquidità finale di un mese e liquidità iniziale del mese successivo?",
+      "opzioni": [
+        "Sono indipendenti perché cambia l’esercizio.",
+        "La seconda coincide sempre con le sole entrate previste.",
+        "La prima diventa la seconda."
+      ],
+      "corretta": 2,
+      "spiegazione": "Il saldo si trascina da un periodo al successivo."
+    },
+    {
+      "id": "gestionale-44",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Quale informazione può dare il budget prima di avviare un investimento?",
+      "opzioni": [
+        "Come potrebbero evolvere flussi di cassa, redditività e tempi di recupero.",
+        "Quanto è stato il magazzino fisico al termine dell’esercizio precedente.",
+        "Quale sarà con certezza il risultato dell’investimento."
+      ],
+      "corretta": 0,
+      "spiegazione": "Il budget è una simulazione utile alla decisione e si aggiorna con i risultati."
+    },
+    {
+      "id": "gestionale-45",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Quale segnale è coerente con uno squilibrio finanziario?",
+      "opzioni": [
+        "Le uscite scadono prima che la liquidità e gli incassi possano coprirle.",
+        "Le vendite crescono di volume a parità di condizioni di pagamento.",
+        "La quota del margine cambia tra reparti mentre gli incassi coprono le scadenze."
+      ],
+      "corretta": 0,
+      "spiegazione": "L’equilibrio finanziario riguarda la disponibilità di denaro al momento delle scadenze."
+    },
+    {
+      "id": "gestionale-46",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Qual è il ciclo del controllo di gestione richiamato nella dispensa?",
+      "opzioni": [
+        "Fissare il prezzo, pagare i fornitori e ignorare gli scostamenti.",
+        "Decidere, misurare i risultati e correggere l’azione in base ai riscontri.",
+        "Registrare, chiudere il bilancio e attendere il nuovo esercizio."
+      ],
+      "corretta": 1,
+      "spiegazione": "Il controllo trasforma la misurazione in correzione delle decisioni."
+    },
+    {
+      "id": "gestionale-47",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Qual è la funzione della DCR nel contesto della dispensa?",
+      "opzioni": [
+        "Stabilire il valore dell’inventario a fine anno.",
+        "Misurare il margine dei prodotti di libera vendita.",
+        "Riepilogare le dispensazioni per la richiesta di rimborso all’ASL."
+      ],
+      "corretta": 2,
+      "spiegazione": "La DCR documenta le prestazioni rimborsabili nel rapporto con il servizio sanitario."
+    },
+    {
+      "id": "gestionale-48",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Quale modello di farmacia privilegia l’ampiezza dell’assortimento nei settori di libera vendita?",
+      "opzioni": [
+        "Il presidio sanitario.",
+        "Il negozio specializzato in un’offerta ristretta.",
+        "Il drugstore."
+      ],
+      "corretta": 2,
+      "spiegazione": "Il modello drugstore punta sull’assortimento ampio."
+    },
+    {
+      "id": "gestionale-49",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Quale scelta evita la confusione fra finanze personali e aziendali?",
+      "opzioni": [
+        "Rilevare e programmare i prelievi direzionali, mantenendo distinti i flussi.",
+        "Valutare la sostenibilità dei prelievi soltanto dopo la chiusura del bilancio.",
+        "Sommare le spese di casa agli acquisti di merce."
+      ],
+      "corretta": 0,
+      "spiegazione": "Distinguere i flussi rende più leggibile la sostenibilità finanziaria."
+    },
+    {
+      "id": "gestionale-50",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Quale distinzione è corretta tra conto economico e cassa in una vendita non ancora incassata?",
+      "opzioni": [
+        "Il ricavo e l’incasso coincidono necessariamente.",
+        "Il ricavo può essere rilevato senza che sia già avvenuto l’incasso.",
+        "L’incasso è sempre precedente alla registrazione del ricavo."
+      ],
+      "corretta": 1,
+      "spiegazione": "Il momento economico può differire da quello monetario."
+    },
+    {
+      "id": "gestionale-51",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Che cosa comprende un sistema premiante coerente con gli appunti?",
+      "opzioni": [
+        "Soltanto premi uguali fissati senza conoscere gli obiettivi.",
+        "Incentivi e uno stile di gestione che allineano il personale agli obiettivi.",
+        "Soltanto sconti destinati ai clienti più frequenti."
+      ],
+      "corretta": 1,
+      "spiegazione": "Il sistema premiante è uno strumento di motivazione orientato ai risultati."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "versione": 1,
+  "id": "informatica-demo",
+  "materia": "Informatica · Demo",
+  "durataMinuti": 15,
+  "categorie": [
+    {
+      "id": "teoria",
+      "nome": "Teoria",
+      "quota": 3
+    },
+    {
+      "id": "pratica",
+      "nome": "Pratica",
+      "quota": 3
+    }
+  ],
+  "domande": [
+    {
+      "id": "t-1",
+      "categoria": "teoria",
+      "tipo": "singola",
+      "testo": "Quale di queste memorie è volatile?",
+      "opzioni": ["SSD", "RAM", "ROM"],
+      "corretta": 1,
+      "spiegazione": "La RAM perde il suo contenuto quando viene tolta l’alimentazione."
+    },
+    {
+      "id": "t-2",
+      "categoria": "teoria",
+      "tipo": "multipla",
+      "testo": "Quali di questi sono linguaggi di programmazione?",
+      "opzioni": ["Python", "HTTP", "JavaScript", "PNG"],
+      "corrette": [0, 2]
+    },
+    {
+      "id": "t-3",
+      "categoria": "teoria",
+      "tipo": "aperta",
+      "testo": "Come si chiama la struttura dati che estrae per primo l’ultimo elemento inserito?",
+      "accettate": ["pila", "stack"]
+    },
+    {
+      "id": "p-1",
+      "categoria": "pratica",
+      "tipo": "riempimento",
+      "testo": "Il numero binario 101 vale {{}} in decimale e {{}} in esadecimale.",
+      "spazi": [["5"], ["5"]]
+    },
+    {
+      "id": "p-2",
+      "categoria": "pratica",
+      "tipo": "singola",
+      "testo": "Qual è il risultato di 17 mod 5?",
+      "opzioni": ["2", "3", "5"],
+      "corretta": 0
+    },
+    {
+      "id": "p-3",
+      "categoria": "pratica",
+      "tipo": "aperta",
+      "testo": "Scrivi il valore decimale del numero binario 1000.",
+      "accettate": ["8", "otto"]
+    }
+  ],
+  "soglia": {
+    "unita": "punti",
+    "valore": 6
+  },
+  "punteggi": {
+    "singola": {
+      "corretta": 2,
+      "errata": -1,
+      "omessa": -1
+    },
+    "multipla": {
+      "corretta": 2,
+      "errata": -1,
+      "omessa": -1
+    },
+    "aperta": {
+      "corretta": 2,
+      "errata": -1,
+      "omessa": -1
+    },
+    "riempimento": {
+      "corretta": 2,
+      "errata": -1,
+      "omessa": -1
+    }
+  }
+}
