@@ -1,4 +1,15 @@
-import { CircleCheck, CircleHelp, CircleMinus, CircleX, Grid2X2, Timer } from "lucide-react";
+import {
+  ChevronLeft,
+  ChevronRight,
+  CircleCheck,
+  CircleDot,
+  CircleHelp,
+  CircleMinus,
+  CircleX,
+  Grid2X2,
+  Send,
+  Timer,
+} from "lucide-react";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Button } from "@/components/ui/button";
@@ -71,7 +82,11 @@ export function TestSession({
   initialPosition: number;
   storedResult: NonNullable<Awaited<ReturnType<typeof readAttempt>>>["storedResult"];
   onPositionChange: (index: number) => void;
-  renderPage: (content: ReactNode, exit?: { onClick: () => void; disabled: boolean }) => ReactNode;
+  renderPage: (
+    content: ReactNode,
+    exit?: { onClick: () => void; disabled: boolean },
+    timer?: ReactNode,
+  ) => ReactNode;
 }) {
   const client = useQueryClient();
   const [position, setPosition] = useState(initialPosition);
@@ -87,7 +102,7 @@ export function TestSession({
   }, [position]);
   const [answers, setAnswers] = useState(attempt.answers);
   const [draft, setDraft] = useState<Answer>(attempt.answers[initialPosition]);
-  const [corrections, setCorrections] = useState<Record<number, Correction>>({});
+  const [correction, setCorrection] = useState<Correction>();
   const [manual, setManual] = useState<Record<string, boolean>>({});
   const [now, setNow] = useState(Date.now);
   const [automatic, setAutomatic] = useState(false);
@@ -103,7 +118,6 @@ export function TestSession({
       setAnswers((previous) =>
         previous.map((item, i) => (i === index ? (feedback ? feedback.answer : answer) : item)),
       );
-      if (feedback) setCorrections((previous) => ({ ...previous, [index]: feedback }));
     },
   });
   const finish = useMutation({
@@ -160,9 +174,18 @@ export function TestSession({
         setShowIndex(false);
         if (index !== position) focusQuestion.current = true;
         setPosition(index);
-        if (index !== position) setDraft(answers[index]);
+        if (index !== position) {
+          setDraft(answers[index]);
+          setCorrection(undefined);
+        }
         onPositionChange(index);
       })
+      .catch(() => {});
+  }
+  function verify() {
+    void record
+      .mutateAsync({ answer: draft, index: position })
+      .then((feedback) => setCorrection(feedback ?? undefined))
       .catch(() => {});
   }
   function submit() {
@@ -314,7 +337,6 @@ export function TestSession({
   }
 
   const locked = record.isPending || finish.isPending || remaining === 0 || attempt.submitted;
-  const correction = corrections[position];
   const savedCount = answers.filter(hasAnswer).length;
   const submitted = !simulation && hasAnswer(answers[position]);
   return renderPage(
@@ -327,18 +349,10 @@ export function TestSession({
                 Domanda {position + 1} di {attempt.questions.length}
               </p>
               <p className="text-sm text-muted-foreground tabular-nums">
-                {savedCount} {savedCount === 1 ? "risposta salvata" : "risposte salvate"}
+                {savedCount} {savedCount === 1 ? "risposta fatta" : "risposte fatte"}
               </p>
             </div>
             <div className="flex items-center gap-2">
-              {remaining !== null && (
-                <Badge variant="outline">
-                  <Timer aria-hidden="true" />
-                  <span className="quiz-timer" aria-label="Tempo rimanente">
-                    {Math.floor(remaining / 60)}:{String(remaining % 60).padStart(2, "0")}
-                  </span>
-                </Badge>
-              )}
               <Sheet
                 open={showIndex}
                 onOpenChange={(open) => {
@@ -368,7 +382,7 @@ export function TestSession({
                   <SheetHeader>
                     <SheetTitle>Indice domande</SheetTitle>
                     <SheetDescription>
-                      {savedCount} di {attempt.questions.length} risposte salvate
+                      {savedCount} di {attempt.questions.length} risposte fatte
                     </SheetDescription>
                   </SheetHeader>
                   <div className="min-h-0 overflow-y-auto px-4 pb-4">
@@ -380,16 +394,17 @@ export function TestSession({
                           <li key={item.id} className="min-w-0">
                             <Button
                               size="lg"
-                              variant={index === position ? "default" : "ghost"}
+                              variant="ghost"
+                              data-answered={answered}
                               disabled={locked}
-                              aria-label={`Domanda ${index + 1}: ${preview}${answered ? " (risposta salvata)" : ""}`}
+                              aria-label={`Domanda ${index + 1}: ${preview}${answered ? " (risposta fatta)" : " (senza risposta)"}`}
                               aria-current={index === position ? "step" : undefined}
                               title={preview}
                               onClick={() => go(index)}
                             >
                               <span className="text-center tabular-nums">{index + 1}</span>
                               <span className="truncate text-left">{preview}</span>
-                              {answered && <CircleCheck aria-hidden="true" />}
+                              {answered && <CircleDot aria-hidden="true" />}
                             </Button>
                           </li>
                         );
@@ -527,8 +542,8 @@ export function TestSession({
               <Button
                 size="lg"
                 variant="secondary"
-                disabled={locked || submitted || !hasAnswer(draft)}
-                onClick={() => record.mutate({ answer: draft, index: position })}
+                disabled={locked || !!correction || !hasAnswer(draft)}
+                onClick={verify}
               >
                 Verifica risposta
               </Button>
@@ -562,30 +577,44 @@ export function TestSession({
         <Button
           size="lg"
           variant="outline"
+          aria-label="Precedente"
+          title="Domanda precedente"
           disabled={locked || position === 0}
           onClick={() => go(position - 1)}
         >
-          Precedente
+          <ChevronLeft aria-hidden="true" className="size-5" />
         </Button>
         <Button
           size="lg"
-          variant={position === attempt.questions.length - 1 ? "outline" : "default"}
-          disabled={locked || position === attempt.questions.length - 1}
-          onClick={() => go(position + 1)}
-        >
-          Successiva
-        </Button>
-        <Button
-          size="lg"
+          aria-label="Consegna"
+          title="Consegna test"
           variant={position === attempt.questions.length - 1 ? "default" : "outline"}
           disabled={record.isPending || finish.isPending}
           onClick={submit}
         >
-          Consegna
+          <Send aria-hidden="true" className="size-5" />
+        </Button>
+        <Button
+          size="lg"
+          aria-label="Successiva"
+          title="Domanda successiva"
+          variant={position === attempt.questions.length - 1 ? "outline" : "default"}
+          disabled={locked || position === attempt.questions.length - 1}
+          onClick={() => go(position + 1)}
+        >
+          <ChevronRight aria-hidden="true" className="size-5" />
         </Button>
       </nav>
     </div>,
     { onClick: exit, disabled: record.isPending || finish.isPending },
+    remaining === null ? undefined : (
+      <Badge variant="outline">
+        <Timer aria-hidden="true" />
+        <span className="quiz-timer" role="timer" aria-label="Tempo rimanente">
+          {Math.floor(remaining / 60)}:{String(remaining % 60).padStart(2, "0")}
+        </span>
+      </Badge>
+    ),
   );
 }
 

@@ -51,7 +51,7 @@ describe("Acquisizione di capacità relazionali e gestionali", () => {
     );
 
   it("prevede 26 domande con tre opzioni e copertura per categoria", () => {
-    expect(exam.domande).toHaveLength(132);
+    expect(exam.domande).toHaveLength(162);
     expect(exam.punteggi.singola).toEqual({ corretta: 2, errata: -1, omessa: -1 });
     for (const [name, target] of Object.entries(parts)) {
       expect(

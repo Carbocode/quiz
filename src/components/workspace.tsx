@@ -54,17 +54,23 @@ function Page({
   title,
   back,
   action,
+  timer,
   children,
 }: {
   title: string;
   action?: React.ReactNode;
+  timer?: React.ReactNode;
   back?: { destination: Destination; label: string };
   children: React.ReactNode;
 }) {
   return (
     <>
       <header className="app-header">
-        <div className="mx-auto grid min-h-15 max-w-4xl header-columns items-center gap-2 px-4 py-2 sm:px-6">
+        <div
+          className="mx-auto grid min-h-15 max-w-4xl header-columns items-center gap-2 px-4 py-2 sm:px-6"
+          data-timed={Boolean(timer)}
+        >
+          {timer && <div className="col-start-1">{timer}</div>}
           {back && (
             <Link
               {...back.destination}
@@ -228,9 +234,10 @@ export function AttemptPage({
           params: { materia },
         });
       }}
-      renderPage={(content, exit) => (
+      renderPage={(content, exit, timer) => (
         <Page
           title={exit ? title : "Risultato"}
+          timer={timer}
           back={
             storedResult
               ? {

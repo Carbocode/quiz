@@ -101,6 +101,12 @@
   & > li > button {
     grid-template-columns: 1.625rem minmax(0, 1fr) 1rem;
     @apply grid h-11 w-full min-w-0 gap-2;
+    &[data-answered="true"] {
+      @apply bg-primary/10 text-primary hover:bg-primary/15 hover:text-primary;
+    }
+    &[aria-current="step"] {
+      @apply inset-ring-2 inset-ring-primary;
+    }
   }
 }
 
@@ -175,6 +181,9 @@
 
 @utility header-columns {
   grid-template-columns: 2.75rem minmax(0, 1fr) 2.75rem;
+  &[data-timed="true"] {
+    grid-template-columns: 5.75rem minmax(0, 1fr) 5.75rem;
+  }
 }
 
 @utility quiz-feedback {

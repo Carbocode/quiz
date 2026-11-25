@@ -1761,6 +1761,396 @@
       ],
       "corretta": 1,
       "spiegazione": "Il sistema premiante è uno strumento di motivazione orientato ai risultati."
+    },
+    {
+      "id": "se-stessi-22",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Un cliente rifiuta la prima proposta e ti accorgi che stai alzando il tono. Quale azione tutela meglio la tua efficacia?",
+      "opzioni": [
+        "Interrompere la conversazione per evitare qualsiasi obiezione.",
+        "Riconoscere l’irritazione, rallentare e chiedere cosa lo frena.",
+        "Mantenere il tono e ripetere la proposta con maggiore fermezza."
+      ],
+      "corretta": 1,
+      "spiegazione": "Secondo gli appunti, riconoscere il proprio tono emotivo aiuta a non trasformare la determinazione in pressione."
+    },
+    {
+      "id": "se-stessi-23",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Quale coppia di risorse personali viene indicata da tutelare nel passaggio sull’energia emotiva?",
+      "opzioni": [
+        "Indipendenza e bisogno di approvazione.",
+        "Precisione e controllo delle emozioni altrui.",
+        "Determinazione e gioia intrinseca."
+      ],
+      "corretta": 2,
+      "spiegazione": "La lezione richiama in modo esplicito la determinazione e la gioia come risorse di chi lavora al banco."
+    },
+    {
+      "id": "se-stessi-24",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Quale domanda aiuta a passare dalla prospettiva del venditore a quella dell’acquirente?",
+      "opzioni": [
+        "«Quale argomento renderebbe più difficile dire di no?»",
+        "«Quale prodotto mi conviene presentare per primo?»",
+        "«In questa situazione, comprerei io ciò che sto proponendo?»"
+      ],
+      "corretta": 2,
+      "spiegazione": "Gli appunti invitano a valutare la proposta dal punto di vista di chi dovrebbe usarla."
+    },
+    {
+      "id": "se-stessi-25",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Quale osservazione valuta il proprio impatto relazionale anziché la sola preparazione tecnica?",
+      "opzioni": [
+        "«Quanti dettagli tecnici riesco a ricordare?»",
+        "«Quanto tempo mi serve per trovare il prodotto?»",
+        "«Come si sente una persona quando parla con me?»"
+      ],
+      "corretta": 2,
+      "spiegazione": "La domanda sposta l’attenzione dall’esecuzione del compito al modo in cui la persona vive l’incontro."
+    },
+    {
+      "id": "se-stessi-26",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Quale sequenza riproduce i quattro livelli relazionali descritti negli appunti?",
+      "opzioni": [
+        "Relazione con se stessi, con i colleghi, con il cliente, con il mercato.",
+        "Relazione con i colleghi, con il cliente, con il mercato, con se stessi.",
+        "Relazione con se stessi, con il mercato, con i colleghi, con il cliente."
+      ],
+      "corretta": 0,
+      "spiegazione": "La dispensa parte dagli atteggiamenti personali e passa dal clima interno alla relazione con il cliente e alla comunicazione verso il mercato."
+    },
+    {
+      "id": "se-stessi-27",
+      "categoria": "se-stessi",
+      "tipo": "singola",
+      "testo": "Un collega attribuisce ogni proposta rifiutata all’atteggiamento dei clienti. Qual è la verifica più produttiva?",
+      "opzioni": [
+        "Contare solo i rifiuti per dimostrare che il problema è esterno.",
+        "Cambiare prodotto a ogni rifiuto senza esaminare il dialogo.",
+        "Osservare quali proprie domande o formulazioni si possono cambiare."
+      ],
+      "corretta": 2,
+      "spiegazione": "Si assume responsabilità quando si individua un’azione propria da provare e se ne osserva il risultato."
+    },
+    {
+      "id": "con-altri-21",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Una cliente racconta un’esperienza negativa. Quale frase riconosce il suo punto di vista senza promettere una soluzione?",
+      "opzioni": [
+        "«Le garantisco che questa volta avrà il risultato che vuole.»",
+        "«Capisco perché, dopo questa esperienza, le sia rimasto il dubbio.»",
+        "«Se segue le istruzioni, non ha motivo di preoccuparsi.»"
+      ],
+      "corretta": 1,
+      "spiegazione": "Riconoscere il senso della preoccupazione crea spazio per l’ascolto senza dare garanzie."
+    },
+    {
+      "id": "con-altri-22",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Due persone pronunciano la stessa frase, una con tono calmo e una con ritmo brusco. Che cosa varia?",
+      "opzioni": [
+        "Il paraverbale, anche se il contenuto verbale è identico.",
+        "Il non verbale, perché tono e ritmo sono gesti.",
+        "Il verbale, perché il significato letterale cambia necessariamente."
+      ],
+      "corretta": 0,
+      "spiegazione": "Tono e ritmo appartengono al modo in cui le parole vengono pronunciate."
+    },
+    {
+      "id": "con-altri-23",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Una persona conosce già bene il prodotto e reagisce soprattutto al modo in cui le si parla. Quale approccio è più adatto?",
+      "opzioni": [
+        "Riconoscere ciò che sa e ascoltare come sta vivendo la situazione.",
+        "Ripartire dalle basi come se fosse disinformata.",
+        "Limitarsi ai dati più tecnici perché una persona informata è sempre razionale."
+      ],
+      "corretta": 0,
+      "spiegazione": "La dispensa tratta informazione e orientamento emotivo come due dimensioni diverse."
+    },
+    {
+      "id": "con-altri-24",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Un cliente in fila è ancora lontano dal banco. Quale gesto evita che si senta ignorato senza interrompere il servizio?",
+      "opzioni": [
+        "Riconoscerne la presenza con un saluto o un cenno.",
+        "Invitarlo a scegliere subito il prodotto prima di poterlo ascoltare.",
+        "Aspettare di chiedergli cosa desidera solo quando arriva il suo turno."
+      ],
+      "corretta": 0,
+      "spiegazione": "Gli appunti suggeriscono di coinvolgere anche chi è in fondo alla fila riconoscendone la presenza."
+    },
+    {
+      "id": "con-altri-25",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Quale reazione è più adatta quando non condividi la conclusione del cliente?",
+      "opzioni": [
+        "Ascoltare il ragionamento e chiarire con rispetto ciò che puoi verificare.",
+        "Dare ragione al cliente per evitare ogni discussione.",
+        "Correggerlo prima che spieghi da dove nasce la sua conclusione."
+      ],
+      "corretta": 0,
+      "spiegazione": "Gli appunti distinguono il diritto a essere ascoltati dall’avere necessariamente ragione."
+    },
+    {
+      "id": "con-altri-26",
+      "categoria": "con-altri",
+      "tipo": "singola",
+      "testo": "Una cliente guarda altrove mentre dici qualcosa di importante. Qual è il miglior seguito?",
+      "opzioni": [
+        "Chiederle con calma quale passaggio le è più utile chiarire.",
+        "Dedurre che non si fidi e ripetere la proposta con maggiore sicurezza.",
+        "Concludere che non sia interessata e accelerare."
+      ],
+      "corretta": 0,
+      "spiegazione": "Lo sguardo offre un indizio, mentre una domanda permette di verificare come è passata la spiegazione."
+    },
+    {
+      "id": "vendita-21",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Una persona accetta un consiglio ma rimanda l’acquisto di una soluzione complementare. Come si interpreta questo caso negli appunti?",
+      "opzioni": [
+        "Come prova che il consiglio complementare era necessariamente inutile.",
+        "Come possibile cross-selling postergato, se il consiglio resta utile nel tempo.",
+        "Come vendita già conclusa, anche senza acquisto."
+      ],
+      "corretta": 1,
+      "spiegazione": "Informare la persona può orientare una scelta futura senza produrre uno scontrino immediato."
+    },
+    {
+      "id": "vendita-22",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Quale comportamento distingue il consiglio professionale dalla pressione commerciale?",
+      "opzioni": [
+        "Usare l’urgenza della persona per chiudere prima una proposta non verificata.",
+        "Formulare una proposta pertinente, spiegarne i limiti e lasciare libera la scelta.",
+        "Presentare un abbinamento fisso a chiunque acquisti nello stesso reparto."
+      ],
+      "corretta": 1,
+      "spiegazione": "La lezione subordina il consiglio al bisogno della persona e all’etica professionale."
+    },
+    {
+      "id": "vendita-23",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Una cliente dice «E se poi non funziona?». Quale valutazione sta esprimendo soprattutto?",
+      "opzioni": [
+        "Il rischio percepito.",
+        "Lo sforzo richiesto.",
+        "Il tempo già impiegato al banco."
+      ],
+      "corretta": 0,
+      "spiegazione": "La domanda riguarda la probabilità che la soluzione sia affidabile ed efficace per il suo caso."
+    },
+    {
+      "id": "vendita-24",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Due proposte hanno lo stesso beneficio atteso. Quale variazione può aumentare il valore percepito a parità di tutto il resto?",
+      "opzioni": [
+        "Ridurre l’impegno richiesto o chiarire meglio il percorso.",
+        "Aumentare il numero di passaggi per farla sembrare più completa.",
+        "Sostituire il beneficio con una descrizione tecnica più lunga."
+      ],
+      "corretta": 0,
+      "spiegazione": "La dispensa collega il valore anche al tempo e allo sforzo che la persona prevede di sostenere."
+    },
+    {
+      "id": "vendita-25",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Una persona chiede un prodotto per affrontare una giornata impegnativa. Che cosa conviene chiarire prima della proposta?",
+      "opzioni": [
+        "Se preferisce una confezione piccola o grande, prima di esplorare il bisogno.",
+        "Quanto costa l’opzione più venduta, senza entrare nel suo contesto.",
+        "Che cosa desidera riuscire a fare e quale difficoltà teme di incontrare."
+      ],
+      "corretta": 2,
+      "spiegazione": "L’esigenza concreta aiuta a distinguere la funzione del prodotto dal beneficio cercato dal cliente."
+    },
+    {
+      "id": "vendita-26",
+      "categoria": "vendita",
+      "tipo": "singola",
+      "testo": "Il team vuole prepararsi a consigliare meglio i prodotti di un reparto poco conosciuto. Quale domanda operativa è più utile?",
+      "opzioni": [
+        "«Quale frase possiamo usare in ogni interazione, indipendentemente dal cliente?»",
+        "«Quale articolo conviene proporre anche senza aver capito il problema?»",
+        "«Quali bisogni soddisfano questi prodotti e in quali casi ha senso proporli?»"
+      ],
+      "corretta": 2,
+      "spiegazione": "La preparazione citata nella dispensa parte da funzione, contesto d’uso e bisogni realmente coperti."
+    },
+    {
+      "id": "marketing-21",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Un’offerta tecnicamente valida viene scelta quasi soltanto quando è scontata. Quale domanda dovrebbe porsi la farmacia?",
+      "opzioni": [
+        "«Come alzare il prezzo di listino per rendere più vistoso lo sconto?»",
+        "«Quale beneficio riconoscibile manca nella percezione della clientela?»",
+        "«Come eliminare tutti i prodotti a prezzo pieno?»"
+      ],
+      "corretta": 1,
+      "spiegazione": "Se la persona non riconosce un valore aggiunto, il prezzo può diventare il criterio dominante."
+    },
+    {
+      "id": "marketing-22",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Una farmacia promette un servizio molto attento, ma i clienti riscontrano fretta a ogni visita. Quale fattore di fedeltà è debole?",
+      "opzioni": [
+        "La distinzione fra vendita assistita e self-service.",
+        "La coerenza tra promessa ed esperienza vissuta.",
+        "La disponibilità di prodotti standardizzati."
+      ],
+      "corretta": 1,
+      "spiegazione": "La fedeltà può indebolirsi se l’esperienza effettiva contraddice l’identità comunicata."
+    },
+    {
+      "id": "marketing-23",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Quale iniziativa interviene sul marketing anche in assenza di pubblicità?",
+      "opzioni": [
+        "Ripetere lo stesso messaggio commerciale senza conoscere il destinatario.",
+        "Organizzare l’accoglienza e l’offerta in base ai bisogni di un gruppo di clienti.",
+        "Registrare in contabilità tutte le fatture del mese."
+      ],
+      "corretta": 1,
+      "spiegazione": "La progettazione di offerta, destinatari e modalità di servizio è parte del marketing."
+    },
+    {
+      "id": "marketing-24",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Una farmacia vuole capire perché un gruppo di clienti si rivolge altrove. Quale domanda di sondaggio è più direttamente utile?",
+      "opzioni": [
+        "«Quanti prodotti abbiamo ordinato questa settimana?»",
+        "«Che cosa trova altrove che qui le manca?»",
+        "«Quale reparto occupa più metri quadrati?»"
+      ],
+      "corretta": 1,
+      "spiegazione": "Un sondaggio può far emergere aspettative non soddisfatte e ragioni della mancata scelta."
+    },
+    {
+      "id": "marketing-25",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Quale distinzione aiuta a leggere l’esempio dell’acquisto d’impulso nella dispensa?",
+      "opzioni": [
+        "L’acquisto self esclude ogni influenza dell’allestimento.",
+        "Vetrina e display orientano chi esplora da sé, mentre la consulenza richiede ascolto e dialogo.",
+        "Vetrina e consulenza funzionano identicamente perché il prodotto è lo stesso."
+      ],
+      "corretta": 1,
+      "spiegazione": "Gli appunti distinguono i punti di contatto del cliente autonomo da quelli della consulenza."
+    },
+    {
+      "id": "marketing-26",
+      "categoria": "marketing",
+      "tipo": "singola",
+      "testo": "Una cliente torna spesso perché la farmacia è sulla strada di casa. Quale informazione aiuterebbe a capire se c’è anche fedeltà?",
+      "opzioni": [
+        "Sapere quanto vale il suo scontrino medio, senza chiederle il motivo della scelta.",
+        "Sapere se la sceglierebbe ancora con un’alternativa altrettanto comoda, e perché.",
+        "Sapere soltanto quante volte è entrata nell’ultimo mese."
+      ],
+      "corretta": 1,
+      "spiegazione": "La frequenza può dipendere dall’abitudine. Una motivazione legata a fiducia o valori indica un legame diverso."
+    },
+    {
+      "id": "gestionale-52",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Quale uso del gestionale va oltre la registrazione di cassa?",
+      "opzioni": [
+        "Incrociare rotazione, vendite e margini per decidere acquisti, scorte e assortimento.",
+        "Conservare il solo totale giornaliero degli incassi.",
+        "Stampare gli scontrini più rapidamente senza analizzare i dati."
+      ],
+      "corretta": 0,
+      "spiegazione": "Negli appunti il gestionale sostiene decisioni di acquisto, organizzazione e verifica."
+    },
+    {
+      "id": "gestionale-53",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Quale attività del titolare appartiene soprattutto al controllo?",
+      "opzioni": [
+        "Definire in anticipo il budget dell’anno successivo.",
+        "Distribuire le responsabilità operative tra i collaboratori prima di iniziare.",
+        "Confrontare i risultati ottenuti con quelli previsti per capire dove correggere."
+      ],
+      "corretta": 2,
+      "spiegazione": "Programmazione e organizzazione vengono prima. Il controllo osserva i risultati e orienta le correzioni."
+    },
+    {
+      "id": "gestionale-54",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Una farmacia vuole ridurre il punto di pareggio senza cambiare prezzi o assortimento. Quale intervento può contribuire?",
+      "opzioni": [
+        "Diminuire un costo fisso, a parità di margine sulle vendite.",
+        "Aumentare l’utile obiettivo mantenendo gli stessi costi.",
+        "Aumentare un costo variabile per ogni unità venduta."
+      ],
+      "corretta": 0,
+      "spiegazione": "Con costi fissi più bassi occorre meno margine complessivo per raggiungere il pareggio."
+    },
+    {
+      "id": "gestionale-55",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Una promozione dimezza il margine unitario. Quale volume permette di conservare lo stesso margine totale, a parità di tutto il resto?",
+      "opzioni": [
+        "La metà delle unità originarie.",
+        "Una volta e mezzo le unità originarie.",
+        "Il doppio delle unità originarie."
+      ],
+      "corretta": 2,
+      "spiegazione": "Il margine totale è il prodotto tra margine unitario e quantità venduta."
+    },
+    {
+      "id": "gestionale-56",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "A parità di acquisti e rimanenze iniziali, che cosa succede al costo del venduto se le rimanenze finali aumentano?",
+      "opzioni": [
+        "Diminuisce, perché più merce resta in giacenza.",
+        "Aumenta, perché più merce risulta venduta.",
+        "Resta invariato, perché dipende esclusivamente dagli acquisti."
+      ],
+      "corretta": 0,
+      "spiegazione": "Le rimanenze finali vengono sottratte dal costo della merce disponibile."
+    },
+    {
+      "id": "gestionale-57",
+      "categoria": "gestionale",
+      "tipo": "singola",
+      "testo": "Prima di comprare grandi quantità a condizioni migliori, quale confronto è decisivo?",
+      "opzioni": [
+        "Confrontare solo le scadenze di pagamento, perché la quantità non influenza il capitale immobilizzato.",
+        "Confrontare il risparmio sul costo con liquidità impegnata, rotazione e rischio di invenduto.",
+        "Confrontare lo sconto con il solo prezzo al pubblico, ignorando il volume."
+      ],
+      "corretta": 1,
+      "spiegazione": "Un vantaggio d’acquisto può perdere valore se la merce gira lentamente o assorbe troppa liquidità."
     }
   ]
 }
