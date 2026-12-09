@@ -1,0 +1,2011 @@
+{
+  "versione": 1,
+  "id": "primo-soccorso",
+  "materia": "Primo soccorso",
+  "durataMinuti": 45,
+  "soglia": {
+    "unita": "punti",
+    "valore": 18
+  },
+  "categorie": [
+    {
+      "id": "urgenze-cardiorespiratorie",
+      "nome": "Urgenze cardio-respiratorie",
+      "sezione": "Urgenze mediche",
+      "quota": 5
+    },
+    {
+      "id": "coscienza-neurologia",
+      "nome": "Sistema nervoso, coscienza e diabete",
+      "sezione": "Urgenze mediche",
+      "quota": 5
+    },
+    {
+      "id": "shock-emorragie",
+      "nome": "Shock ed emorragie",
+      "sezione": "Emergenze traumatiche e cutanee",
+      "quota": 5
+    },
+    {
+      "id": "lesioni-cute",
+      "nome": "Lesioni della cute, ferite e tetano",
+      "sezione": "Emergenze traumatiche e cutanee",
+      "quota": 4
+    },
+    {
+      "id": "caldo-freddo-cassetta",
+      "nome": "Ustioni, congelamenti e cassetta PS",
+      "sezione": "Emergenze traumatiche e cutanee",
+      "quota": 4
+    },
+    {
+      "id": "malori-ambientali",
+      "nome": "Malori ambientali e avvelenamenti",
+      "sezione": "Cause ambientali",
+      "quota": 4
+    },
+    {
+      "id": "blsd-funzioni-vitali",
+      "nome": "BLS-D e funzioni vitali",
+      "sezione": "Sostenimento funzioni vitali",
+      "quota": 5
+    }
+  ],
+  "punteggi": {
+    "singola": {
+      "corretta": 1,
+      "errata": 0,
+      "omessa": 0
+    },
+    "multipla": {
+      "corretta": 1,
+      "errata": 0,
+      "omessa": 0
+    },
+    "aperta": {
+      "corretta": 1,
+      "errata": 0,
+      "omessa": 0
+    },
+    "riempimento": {
+      "corretta": 1,
+      "errata": 0,
+      "omessa": 0
+    }
+  },
+  "domande": [
+    {
+      "id": "ps-urgenze-cardiorespiratorie-01",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Qual è la sequenza corretta di organizzazione biologica dell’organismo?",
+      "opzioni": [
+        "Tessuto → Cellula → Apparato → Organo.",
+        "Cellula → Tessuto → Organo → Apparato.",
+        "Cellula → Organo → Tessuto → Apparato."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-02",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Quali sono le funzioni principali della cellula riportate nelle slide?",
+      "opzioni": [
+        "Produzione di energia, processi di sintesi e produzione di scarti.",
+        "Produzione di energia, contrazione cardiaca e filtrazione renale.",
+        "Processi di sintesi, trasporto di ossigeno e coagulazione del sangue."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-03",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Che cosa avviene nella meccanica respiratoria durante l’inspirazione?",
+      "opzioni": [
+        "Contrazione muscolare, abbassamento del diaframma e aumento del volume toracico.",
+        "Rilassamento muscolare, innalzamento del diaframma e aumento del volume toracico.",
+        "Contrazione muscolare, innalzamento del diaframma e riduzione del volume toracico."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-04",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Qual è la composizione approssimativa dei gas espirati rispetto a quelli inspirati?",
+      "opzioni": [
+        "O2 scende dal 20,95% al 4,00% e CO2 sale dallo 0,04% al 16,40%.",
+        "O2 scende dal 20,95% al 16,40% e CO2 sale dallo 0,04% al 4,00%.",
+        "O2 sale dal 16,40% al 20,95% e CO2 scende dal 4,00% allo 0,04%."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-05",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Che cosa indica la sigla FR e qual è il suo valore normale nell’adulto sano?",
+      "opzioni": [
+        "Flusso Respiratorio: tra 60 e 80 atti al minuto.",
+        "Frequenza Respiratoria: tra 24 e 32 atti al minuto.",
+        "Frequenza Respiratoria: tra 12 e 16 atti al minuto."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-06",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Quali caratteristiche definiscono il respiro normale in un adulto sano?",
+      "opzioni": [
+        "Espansione simmetrica e ritmica, 12-16 atti/min, silenzioso e senza cianosi.",
+        "Espansione profonda e lenta, 6-10 atti/min, con uso dei muscoli accessori.",
+        "Espansione asimmetrica e rapida, 20-26 atti/min, con lievi fischi espiratori."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-07",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Quale tra i seguenti è un tipico segno di gravità respiratoria?",
+      "opzioni": [
+        "Frequenza respiratoria intorno a 14 atti/min con mucose rosee e asciutte.",
+        "Posizione seduta obbligatoria, uso di muscoli accessori e frasi brevi e interrotte.",
+        "Posizione supina spontanea, respiro silenzioso e capacità di parlare a lungo."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-08",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Che cosa si intende per cianosi?",
+      "opzioni": [
+        "La colorazione bluastra delle mucose e delle estremità per scarsa ossigenazione.",
+        "L’arrossamento intenso del volto associato a crisi ipertensiva o ictus cerebrale.",
+        "Il pallore bianco terreo del volto associato tipicamente a infarto del miocardio."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-09",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Monossido di carbonio, gas domestico e alta montagna causano difficoltà respiratoria per alterazione di quale fase?",
+      "opzioni": [
+        "Della fase cellulare della respirazione (incapacità cellulare di usare ossigeno).",
+        "Della fase di scambio alveolo-capillare (ispessimento o liquidi nella membrana).",
+        "Dell’aria atmosferica (scarso contenuto di ossigeno che raggiunge gli alveoli)."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-10",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "In quale fase della respirazione agisce l’intossicazione da cianuro?",
+      "opzioni": [
+        "Fase ventilatoria: provoca ostruzione meccanica delle vie aeree superiori.",
+        "Fase cellulare: le cellule non sono più in grado di utilizzare l’ossigeno.",
+        "Fase cardio-circolatoria: riduce bruscamente la quantità di emoglobina."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-11",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Che cos’è l’attacco asmatico e quale rumore respiratorio lo caratterizza?",
+      "opzioni": [
+        "Rottura del sacco pleurico con ingresso di aria nel torace e ferita soffiante.",
+        "Ristagno di sangue e liquidi negli alveoli polmonari, con gorgoglio respiratorio.",
+        "Spasmo della muscolatura bronchiale che restringe i bronchi, con fischi espiratori."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-12",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Che cos’è l’edema polmonare acuto (EPA) e quale segno tipico presenta?",
+      "opzioni": [
+        "Occlusione di un’arteria cerebrale con deviazione della bocca e parola confusa.",
+        "Spasmo improvviso della muscolatura bronchiale senza liquidi e fischi espiratori.",
+        "Ristagno di sangue nel circolo polmonare con liquidi negli alveoli e gorgoglio."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-13",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Quale posizione va fatta assumere a una persona cosciente con fatica respiratoria?",
+      "opzioni": [
+        "Posizione prona con il capo abbassato per favorire la fuoriuscita di secrezioni.",
+        "Posizione antishock supina con gli arti inferiori sollevati e abiti ben chiusi.",
+        "Posizione seduta, allentando gli abiti stretti sul torace ed evitando sforzi."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-14",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Qual è il percorso corretto della piccola circolazione e della grande circolazione?",
+      "opzioni": [
+        "Piccola: cuore → tessuti → cuore; Grande: cuore → polmoni → cuore.",
+        "Piccola: polmoni → tessuti → cuore; Grande: tessuti → polmoni → cuore.",
+        "Piccola: cuore → polmoni → cuore; Grande: cuore → tessuti → cuore."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-15",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Come si distinguono arterie, vene e capillari rispetto al cuore e agli scambi?",
+      "opzioni": [
+        "Arterie in uscita dal cuore, vene in entrata al cuore, capillari sede di scambio.",
+        "Vene in uscita dal cuore, arterie in entrata al cuore, capillari sede di scambio.",
+        "Arterie in uscita dal cuore, capillari in entrata al cuore, vene sede di scambio."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-16",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "In quali proporzioni è suddiviso il sangue tra plasma e componente corpuscolare?",
+      "opzioni": [
+        "55% plasma (componente liquida) e 45% componente corpuscolare (globuli e piastrine).",
+        "45% plasma (componente liquida) e 55% componente corpuscolare (globuli e piastrine).",
+        "75% plasma (componente liquida) e 25% componente corpuscolare (solo globuli rossi)."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-17",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Quali sono i valori medi normali di frequenza cardiaca e pressione arteriosa nell’adulto sano?",
+      "opzioni": [
+        "Frequenza cardiaca 60-80 battiti/min e pressione arteriosa 120/80 mmHg.",
+        "Frequenza cardiaca 100-120 battiti/min e pressione arteriosa 150/100 mmHg.",
+        "Frequenza cardiaca 40-50 battiti/min e pressione arteriosa 90/50 mmHg."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-18",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Che cosa esprimono la pressione arteriosa sistolica e quella diastolica?",
+      "opzioni": [
+        "Sistolica: valore minimo in rilasciamento; Diastolica: valore massimo in contrazione.",
+        "Sistolica: pressione nelle vene periferiche; Diastolica: pressione nei capillari.",
+        "Sistolica: valore massimo in contrazione; Diastolica: valore minimo in rilasciamento."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-19",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Nella misurazione della pressione arteriosa con fonendoscopio, a cosa corrispondono sistolica e diastolica?",
+      "opzioni": [
+        "Scomparsa dei toni di Korotkoff = sistolica; comparsa dei toni = diastolica.",
+        "Comparsa dei toni di Korotkoff = sistolica; scomparsa dei toni = diastolica.",
+        "Smorzamento dei toni = sistolica; gonfiaggio del bracciale = diastolica."
+      ],
+      "corretta": 1,
+      "spiegazione": "Si sgonfia a 2-3 mmHg/s e si attende almeno 1-2 minuti prima di ripetere la misura."
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-20",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Quali segni e sintomi indicano una gravità cardiocircolatoria?",
+      "opzioni": [
+        "Dolore puntorio localizzato evocato dalla digitopressione, cute asciutta e polso lento.",
+        "Dolore toracico o peso allo stomaco, pallore, sudore freddo, polso piccolo e frequente.",
+        "Colorito roseo, respiro lento e silenzioso, polso pieno e assenza di sudorazione."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-21",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Come si distingue il dolore toracico viscerale da quello somatico?",
+      "opzioni": [
+        "Viscerale: superficiale, puntorio, ben localizzato, non irradiato e varia con la pressione.",
+        "Viscerale: profondo, costrittivo, diffuso, spesso irradiato, non varia con respiro o pressione.",
+        "Somatico: profondo, costrittivo come una morsa, sempre irradiato e indipendente dai movimenti."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-22",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Che cos’è l’aterosclerosi secondo le slide?",
+      "opzioni": [
+        "Infiammazione acuta delle sierose pleuriche causata da penetrazione di aria nel torace.",
+        "Restringimento e rigidità delle arterie da placche di colesterolo con rischio di trombo.",
+        "Dilatazione delle vene degli arti inferiori con accumulo locale di liquidi sottocutanei."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-23",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Come viene definito l’infarto del miocardio nelle slide?",
+      "opzioni": [
+        "Necrosi di un’area di tessuto miocardico; è una patologia tempo-dipendente.",
+        "Contrazione spastica transitoria dei bronchi; si risolve sempre spontaneamente.",
+        "Rottura di un capillare cutaneo superficiale; non richiede intervento tempestivo."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-24",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Quale gruppo elenca esclusivamente fattori di rischio cardiaco mostrati a lezione?",
+      "opzioni": [
+        "Fumo, sedentarietà, obesità, diabete, ipertensione e colesterolo/trigliceridi alti.",
+        "Esclusivamente età inferiore a 20 anni, ipotensione cronica e bassa frequenza cardiaca.",
+        "Attività fisica regolare, pressione 120/80 mmHg, peso nella norma e assenza di fumo."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-urgenze-cardiorespiratorie-25",
+      "categoria": "urgenze-cardiorespiratorie",
+      "tipo": "singola",
+      "testo": "Qual è la procedura corretta di primo soccorso nel sospetto di infarto (gravità cardiocircolatoria)?",
+      "opzioni": [
+        "Attendere 30 minuti prima del 112/118, somministrare acqua zuccherata e far sdraiare prono.",
+        "Chiamare 112/118, far camminare lentamente la persona, posizione antishock e caffè caldo.",
+        "Chiamare 112/118, immobilità assoluta, posizione semi-seduta/antalgica, niente cibi o bevande."
+      ],
+      "corretta": 2,
+      "spiegazione": "Se il soggetto perde coscienza occorre iniziare subito il BLS."
+    },
+    {
+      "id": "ps-coscienza-neurologia-01",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Che cosa indicano le sigle SNC e SNP?",
+      "opzioni": [
+        "SNC: Sistema Nervoso Cosciente (soli nervi motori); SNP: Sistema Nervoso Profondo (meningi).",
+        "SNC: Sistema Nervoso Centrale (encefalo e midollo); SNP: Sistema Nervoso Periferico (nervi).",
+        "SNC: Sistema Nervoso Cardiaco (cuore e vasi); SNP: Sistema Nervoso Polmonare (bronchi)."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-coscienza-neurologia-02",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Da quali tre parti è costituito l’encefalo?",
+      "opzioni": [
+        "Nervi sensitivi, nervi motori e nervi misti.",
+        "Midollo spinale, meningi e nervi spinali.",
+        "Cervello, cervelletto e tronco encefalico."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-coscienza-neurologia-03",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Quali funzioni controlla il sistema nervoso autonomo (della vita vegetativa)?",
+      "opzioni": [
+        "Linguaggio articolato, memoria volontaria e contrazione dei muscoli scheletrici.",
+        "Frequenza cardiaca, calibro vasale, respirazione, apparato digerente e ghiandole.",
+        "Movimento volontario degli arti superiori, deambulazione e postura eretta cosciente."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-coscienza-neurologia-04",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Qual è la sequenza corretta del metodo di soccorso in 5 fasi?",
+      "opzioni": [
+        "Chiamata 112/118 → controllo secondario → manovre/attesa → sicurezza/dinamica → controllo primario.",
+        "Sicurezza/dinamica → controllo primario → controllo secondario → chiamata 112/118 → manovre/attesa.",
+        "Manovre/attesa → sicurezza/dinamica → controllo secondario → chiamata 112/118 → controllo primario."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-coscienza-neurologia-05",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Che cosa significa la sigla AVPU per valutare i livelli di coscienza?",
+      "opzioni": [
+        "Attivo (sveglio), Vigile (orientato), Pallido (sincope), Urente (dolore acuto).",
+        "Airway (vie aeree), Ventilation (respiro), Pulse (polso), Urgency (urgenza clinica).",
+        "Alert (sveglio), Verbal (stimolo verbale), Pain (stimolo doloroso), Unresponsive (non risponde)."
+      ],
+      "corretta": 2,
+      "spiegazione": "Lo stato U (Unresponsive) identifica sempre una situazione grave."
+    },
+    {
+      "id": "ps-coscienza-neurologia-06",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Quali parametri valuta la scala GCS (Glasgow Coma Scale) e cosa indica un punteggio 3-8?",
+      "opzioni": [
+        "Colorito cutaneo, pupille e temperatura corporea; punteggio 3-8 = moderato (Moderate).",
+        "Apertura occhi, risposta verbale e risposta motoria; punteggio 3-8 = grave (Severe).",
+        "Frequenza cardiaca, respiro e pressione arteriosa; punteggio 3-8 = lieve (Mild)."
+      ],
+      "corretta": 1,
+      "spiegazione": "GCS: Mild 13-15, Moderate 9-12, Severe 3-8."
+    },
+    {
+      "id": "ps-coscienza-neurologia-07",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Nella valutazione del colorito del viso, a quali condizioni si associano rispettivamente viso bianco, rosso e bluastro?",
+      "opzioni": [
+        "Bianco: malattia epatica; Rosso: ipossia grave; Bluastro: infarto del miocardio.",
+        "Bianco: lipotimia/sincope/shock; Rosso: ipertensione/ictus/alcolismo; Bluastro: asfissia/ipossia.",
+        "Bianco: ipertensione/ictus; Rosso: asfissia/ipossia; Bluastro: lipotimia/sincope/shock."
+      ],
+      "corretta": 1,
+      "spiegazione": "Giallo si associa a malattia epatica; bianco terreo a infarto del miocardio."
+    },
+    {
+      "id": "ps-coscienza-neurologia-08",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Quale posizione di attesa è indicata in caso di pallore (lipotimia/sincope) rispetto al rossore (ipertensione/ictus)?",
+      "opzioni": [
+        "Pallore: supino con gambe sollevate (antishock); Rossore: supino con tronco sollevato.",
+        "Pallore: supino con tronco sollevato; Rossore: supino con gambe sollevate (antishock).",
+        "Pallore: posizione seduta rigida; Rossore: posizione prona con capo abbassato."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-coscienza-neurologia-09",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Quali segni e sintomi preannunciano tipicamente una pre-sincope o sincope?",
+      "opzioni": [
+        "Rigidità muscolare improvvisa, trisma mandibolare e contrazioni ritmiche degli arti.",
+        "Viso rosso acceso, pelle calda e secca, respiro con gorgoglio e febbre elevata.",
+        "Pallore, pelle fredda, sudorazione, debolezza, vista annebbiata e calo dell’udito/ronzii."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-coscienza-neurologia-10",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Qual è la corretta procedura di primo soccorso in caso di pre-sincope o sincope?",
+      "opzioni": [
+        "Scuotere energicamente la persona, gettare acqua fredda e farla alzare subito in piedi.",
+        "Posizione antishock, liberare abiti stretti, arieggiare; se si prolunga 112/118 e BLS.",
+        "Posizione seduta rigida, somministrare caffè o alcolici e non sdraiare mai il soggetto."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-coscienza-neurologia-11",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Che cosa significa la sigla T.I.A. e in che cosa differisce dall’ictus cerebrale?",
+      "opzioni": [
+        "Attacco Ischemico Transitorio: l’alterazione del circolo e il deficit funzionale sono temporanei.",
+        "Trauma Interno Addominale: comporta sempre emorragia viscerale e richiede posizione antishock.",
+        "Trombosi Ipertensiva Acuta: indica esclusivamente un ictus emorragico con danno permanente."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-coscienza-neurologia-12",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Che cosa significa la sigla FAST per riconoscere i segni di ictus cerebrale?",
+      "opzioni": [
+        "Force (forza muscolare), Alert (vigilanza), Sleep (sonnolenza), Temperature (ipotermia).",
+        "Fever (febbre alta), Airway (vie aeree), Shock (calo pressorio), Trauma (lesione cranica).",
+        "Face (bocca deviata), Arm (caduta braccio), Speech (parola confusa), Time (chiamare 112/118)."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-coscienza-neurologia-13",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Qual è la procedura corretta di primo soccorso nel sospetto di ictus cerebrale?",
+      "opzioni": [
+        "Allertare 112/118, tronco leggermente sollevato se cosciente, PLS se incosciente, MAI antishock.",
+        "Allertare 112/118, mettere sempre in posizione antishock e somministrare acqua zuccherata.",
+        "Far camminare il soggetto per valutare l’equilibrio e attendere 20 minuti prima del 112/118."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-coscienza-neurologia-14",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Qual è la sequenza corretta delle fasi della crisi epilettica di Grande Male?",
+      "opzioni": [
+        "Fase clonica → fase di ripresa → eventuale aura → perdita di coscienza → fase tonica.",
+        "Perdita di coscienza → fase di ripresa → fase tonica → eventuale aura → fase clonica.",
+        "Eventuale aura → perdita di coscienza → fase tonica → fase clonica → fase di ripresa."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-coscienza-neurologia-15",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Che cosa distingue la fase tonica dalla fase clonica nella crisi epilettica di Grande Male?",
+      "opzioni": [
+        "Tonica (~30 s): rigidità, trisma, apnea; Clonica (~1-2 min): contrazioni ritmiche e scatti.",
+        "Tonica: persona sveglia con sguardo fisso; Clonica: sonno profondo senza convulsioni.",
+        "Tonica (~5 min): completo rilassamento muscolare; Clonica (~30 s): assenza di movimenti."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-coscienza-neurologia-16",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Quale comportamento è corretto durante una crisi epilettica?",
+      "opzioni": [
+        "Inserire un oggetto rigido tra i denti per la lingua e tenere bloccati con forza gli arti.",
+        "Stimolare e schiaffeggiare il soggetto per svegliarlo, somministrando subito acqua fresca.",
+        "Chiamare 112/118, proteggere dagli urti, allentare abiti, NON forzare la bocca né immobilizzare."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-coscienza-neurologia-17",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Come si manifesta il Piccolo Male (crisi di assenza) in età infantile?",
+      "opzioni": [
+        "Crisi convulsiva prolungata che compare esclusivamente in presenza di febbre sopra 39 °C.",
+        "Breve sospensione della coscienza senza caduta, sguardo fisso («si incanta»), non risponde.",
+        "Caduta violenta a terra con rigidità prolungata, cianosi intensa e morsicatura della lingua."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-coscienza-neurologia-18",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Che cosa occorre fare nel primo soccorso di un bambino con convulsioni febbrili?",
+      "opzioni": [
+        "Allentare abiti, non forzare la bocca, proteggere da traumi e a fine crisi porlo in P.L.S.",
+        "Forzare l’apertura della bocca, immobilizzare braccia e gambe e tenerlo supino a fine crisi.",
+        "Somministrare liquidi durante le scosse muscolari e impedirgli di riposare al termine."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-coscienza-neurologia-19",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Qual è il valore normale della glicemia e cosa distingue il diabete di tipo I dal tipo II?",
+      "opzioni": [
+        "40-60 mg/100 ml; tipo I da riduzione dei recettori, tipo II da assenza completa di glucosio.",
+        "140-180 mg/100 ml; tipo I da carenza di ADH, tipo II da eccesso di globuli rossi.",
+        "80-100 mg/100 ml; tipo I da iposecrezione di insulina, tipo II da riduzione dei recettori."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-coscienza-neurologia-20",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Che cos’è il diabete insipido secondo le slide?",
+      "opzioni": [
+        "Malattia metabolica da mancanza di ormone ADH con perdita di molta acqua in urine diluite.",
+        "Abbassamento rapido della glicemia causato da un dosaggio eccessivo di insulina.",
+        "Forma giovanile di diabete mellito da carenza di insulina con alito fortemente acetonico."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-coscienza-neurologia-21",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Quali segni distinguono la crisi di ipoglicemia da quella di iperglicemia?",
+      "opzioni": [
+        "Ipoglicemia: graduale, pelle rossa/asciutta, alito acetonico; Iperglicemia: rapida, pelle pallida/sudata, tremori.",
+        "Ipoglicemia: pelle calda e sete intensa; Iperglicemia: assenza di alterazioni della coscienza.",
+        "Ipoglicemia: rapida, pelle pallida/fredda/sudata, tremori; Iperglicemia: graduale, pelle rossa/asciutta, alito acetonico."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-coscienza-neurologia-22",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Quali sono le cause principali di una crisi ipoglicemica?",
+      "opzioni": [
+        "Eccessivo dosaggio di insulina, scarsa assunzione di cibo, sforzo prolungato o vomito.",
+        "Mancanza congenita di ormone ADH associata a eccessiva assunzione di acqua salata.",
+        "Mancata somministrazione di insulina, eccesso di zuccheri introdotti e infezioni acute."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-coscienza-neurologia-23",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "In una sospetta crisi diabetica con soggetto cosciente, cosa si fa se resta il dubbio tra ipo e iperglicemia?",
+      "opzioni": [
+        "Allertare 112/118 e somministrare comunque acqua e zucchero (o zucchero sotto la lingua).",
+        "Allertare 112/118 e iniettare subito una dose aggiuntiva di insulina senza misurare nulla.",
+        "Evitare qualsiasi somministrazione di zucchero fino all’esito degli esami di laboratorio."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-coscienza-neurologia-24",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Come si gestisce una persona con sospetta crisi diabetica se è INCOSCIENTE (ma respira)?",
+      "opzioni": [
+        "Allertare 112/118, non dare nulla per bocca, mettere in P.L.S. e controllare funzioni vitali.",
+        "Mantenerla seduta con il capo flesso in avanti attendendo che riprenda conoscenza da sola.",
+        "Versare lentamente acqua e zucchero in bocca per stimolare la deglutizione e il risveglio."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-coscienza-neurologia-25",
+      "categoria": "coscienza-neurologia",
+      "tipo": "singola",
+      "testo": "Che cosa ricorda la sigla mnemonica AEIOU per le cause di alterazione della coscienza?",
+      "opzioni": [
+        "Aria/asfissia, Emorragia esterna, Infarto acuto, Ostruzione bronchiale, Ustioni gravi.",
+        "Alcool/avvelenamenti, Epilessia, Incidenti cranioencefalici/infezioni, Overdose, Uremia/metaboliche.",
+        "Asma bronchiale, Edema polmonare, Ipertensione arteriosa, Orticaria allergica, Urto toracico."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-shock-emorragie-01",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Che cos’è lo shock e quali sono i tre meccanismi che lo determinano?",
+      "opzioni": [
+        "Reazione emotiva breve senza caduta pressoria: paura intensa, ipertensione arteriosa o iperventilazione.",
+        "Aumento improvviso della pressione arteriosa: eccesso di liquidi, vasocostrizione o sforzo muscolare.",
+        "Sofferenza grave da ridotto afflusso di sangue per caduta pressoria: calo liquidi, vasodilatazione o deficit cardiaco."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-shock-emorragie-02",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Quali sono le tre categorie principali in cui si classifica lo shock?",
+      "opzioni": [
+        "Shock ipovolemico, shock cardiogeno e shock distributivo (neurogeno, settico, anafilattico).",
+        "Shock respiratorio, shock metabolico e shock cutaneo (termico, elettrico, chimico).",
+        "Shock arterioso, shock venoso e shock capillare (superficiale, medio, profondo)."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-shock-emorragie-03",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Quali sono le cause tipiche dello shock ipovolemico?",
+      "opzioni": [
+        "Emorragie imponenti (sangue), ustioni gravi ed estese (plasma), vomito, diarrea, sudorazione profusa o diuretici.",
+        "Infarto del miocardio, aritmie maligne ventricolari o ostruzione acuta del circolo cardiaco.",
+        "Reazioni allergiche con rilascio di istamina, lesioni del midollo spinale o sepsi batterica."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-shock-emorragie-04",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Quale modificazione funzionale caratterizza lo shock cardiogeno?",
+      "opzioni": [
+        "Riduzione del volume ematico circolante dovuta a perdita massiva di sangue o di plasma.",
+        "Alterata regolazione del tono vasale per liberazione di istamina o tossine batteriche.",
+        "Deficit di pompa per diminuita capacità contrattile del cuore (es. infarto o ostruzione circolo)."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-shock-emorragie-05",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Quale abbinamento descrive correttamente i tre tipi di shock distributivo?",
+      "opzioni": [
+        "Neurogeno: emorragia grave; Anafilattico: infarto cardiaco; Settico: ustioni estese.",
+        "Neurogeno: lesioni midollari; Anafilattico: allergia/istamina; Settico: infezioni gravi/tossine.",
+        "Neurogeno: infezioni gravi; Anafilattico: lesioni midollari; Settico: reazioni allergiche."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-shock-emorragie-06",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Quali segni e sintomi orientano verso uno stato di shock?",
+      "opzioni": [
+        "Colorito roseo, cute calda e asciutta, polso lento e pieno, respiro profondo e silenzioso.",
+        "Pallore, cute fredda e sudata, polso debole e frequente, respiro superficiale e frequente, sete.",
+        "Viso rosso acceso, pressione molto elevata, aumento della diuresi e assenza di sete."
+      ],
+      "corretta": 1,
+      "spiegazione": "Nello shock neurogeno si possono osservare bradicardia e cute calda."
+    },
+    {
+      "id": "ps-shock-emorragie-07",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Qual è la procedura corretta di primo soccorso nel paziente in shock?",
+      "opzioni": [
+        "112/118, rimuovere se possibile la causa, posizione antishock (se indicata), coprire, NO liquidi (no alcol/caffè).",
+        "Far camminare il soggetto per stimolare il circolo e dare abbondante acqua fredda per la sete.",
+        "112/118, somministrare caffè caldo o liquori per alzare la pressione e scoprire il paziente."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-shock-emorragie-08",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "In quali condizioni la posizione antishock è SCONSIGLIATA?",
+      "opzioni": [
+        "Qualsiasi soggetto cosciente che presenti pallore cutaneo e lieve abbassamento pressorio.",
+        "Traumi/politraumi, trauma cranico o ictus, insufficienza respiratoria e ultimi mesi di gravidanza.",
+        "Lipotimia semplice, sincope da caldo e piccole emorragie venose degli arti inferiori."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-shock-emorragie-09",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Quale posizione va adottata nella donna negli ultimi mesi di gravidanza quando l’antishock è sconsigliata?",
+      "opzioni": [
+        "Posizione supina piatta con arti inferiori molto sollevati.",
+        "Posizione laterale di sicurezza (P.L.S.) sul fianco sinistro.",
+        "Posizione prona con il tronco inclinato verso il basso."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-shock-emorragie-10",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Da quali fattori dipende la gravità di un’emorragia?",
+      "opzioni": [
+        "Soltanto dall’età del soccorritore e dal tipo di medicazione disponibile sul posto.",
+        "Volume di sangue perso, tempo di uscita del sangue e stato generale della persona.",
+        "Esclusivamente dal colore della cute circostante e dalla temperatura ambientale."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-shock-emorragie-11",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Quali volumi di perdita ematica sono indicati come critici per adulto, bambino e lattante?",
+      "opzioni": [
+        "Adulto: 250 ml; Bambino: 100 ml; Lattante: 20 ml.",
+        "Adulto: 3 L; Bambino: 1,5 L; Lattante: 500 ml.",
+        "Adulto: 1 L; Bambino: 500 ml; Lattante: 150 ml."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-shock-emorragie-12",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Come si classificano le emorragie per tipologia di vaso e per localizzazione?",
+      "opzioni": [
+        "Vaso: ipovolemiche, cardiogene, distributive; Localizzazione: aperte, chiuse, miste.",
+        "Vaso: arteriose, venose, capillari, miste; Localizzazione: esterne, esteriorizzate, interne.",
+        "Vaso: semplici, gravi, gravissime; Localizzazione: craniche, toraciche, addominali."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-shock-emorragie-13",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Quali regole generali valgono per la posizione nelle emorragie e per l’effetto del freddo?",
+      "opzioni": [
+        "Sempre posizione eretta per tutte le sedi; il calore agisce da vasocostrittore rapido.",
+        "Parti alte → antishock; parti basse → semiseduta; il freddo agisce da vasodilatatore.",
+        "Parti alte → semiseduta; parti basse → antishock; il freddo agisce da vasocostrittore."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-shock-emorragie-14",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Qual è la sequenza progressiva corretta nelle emorragie esterne (dopo autoprotezione)?",
+      "opzioni": [
+        "1° Laccio Emostatico Arterioso (L.E.A.) → 2° Bendaggio compressivo → 3° Compressione diretta.",
+        "1° Bendaggio compressivo → 2° Laccio Emostatico Arterioso (L.E.A.) → 3° Compressione diretta.",
+        "1° Compressione diretta → 2° Bendaggio compressivo → 3° Laccio Emostatico Arterioso (L.E.A.)."
+      ],
+      "corretta": 2,
+      "spiegazione": "Slide 15 (Lezione 4): il L.E.A. è il terzo livello, solo eccezionalmente in estrema necessità."
+    },
+    {
+      "id": "ps-shock-emorragie-15",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Quali sono le prime procedure da eseguire in un’emorragia esterna?",
+      "opzioni": [
+        "Autoprotezione, far sedere/sdraiare, sollevare l’arto, compressione diretta, tampone compressivo, ghiaccio, no alcol.",
+        "Applicare subito il L.E.A. sotto il gomito, rimuovere i coaguli e somministrare bevande alcoliche.",
+        "Tenere in piedi il ferito, abbassare l’arto leso, lavare con alcol denaturato e applicare calore locale."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-shock-emorragie-16",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Che cosa bisogna fare se un’emorragia esterna continua a sanguinare nonostante la prima compressione?",
+      "opzioni": [
+        "Allertare 112/118, tranquillizzare, posizione antishock, bendaggio compressivo a più strati, ghiaccio, monitorare.",
+        "Rimuovere le garze intrise, lasciare la ferita esposta all’aria e applicare pomata cicatrizzante.",
+        "Far alzare il ferito, applicare impacchi caldo-umidi e attendere 20 minuti prima del 112/118."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-shock-emorragie-17",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Quali sono i principali punti di compressione arteriosa a distanza indicati nelle slide?",
+      "opzioni": [
+        "Vena giugulare al collo (arto superiore) e vena safena alla caviglia (arto inferiore).",
+        "Arteria radiale al polso (arto superiore) e arteria dorsale del piede (arto inferiore).",
+        "Arteria ascellare / omerale (arto superiore) e arteria femorale (arto inferiore)."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-shock-emorragie-18",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Che cosa significa la sigla L.E.A. e quando va applicato?",
+      "opzioni": [
+        "Laccio Emostatico Automatico: sempre come prima manovra su qualsiasi ferita sanguinante.",
+        "Laccio Emostatico Arterioso: solo eccezionalmente, in caso di estrema necessità.",
+        "Lavaggio Ematico Antisettico: procedura di detersione prima del bendaggio compressivo."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-shock-emorragie-19",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Con quali materiali e in quale punto va applicato il L.E.A.?",
+      "opzioni": [
+        "Striscia/cintura di stoffa, cravatta o foulard (no spago/filo/nylon), tra ferita e cuore, sopra gomito o ginocchio.",
+        "Spago, filo di ferro o calza di nylon ben stretti, sempre sotto il gomito o sotto il ginocchio.",
+        "Qualsiasi cordino sottile applicato direttamente sopra i margini della ferita aperta."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-shock-emorragie-20",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Quali regole di gestione temporale sono obbligatorie dopo l’applicazione del L.E.A.?",
+      "opzioni": [
+        "Segnare l’orario di inizio, renderlo visibile e allentarlo ogni 20 minuti solo per 2 minuti.",
+        "Coprirlo sotto le coperte, non segnare l’orario e non allentarlo mai prima di 2 ore.",
+        "Allentarlo ogni 2 minuti per 20 minuti lasciando il ferito in posizione seduta."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-shock-emorragie-21",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Come si definisce un’emorragia esteriorizzata?",
+      "opzioni": [
+        "Fuoriuscita di sangue in una cavità corporea emessa poi all’esterno da un orifizio naturale.",
+        "Raccolta di sangue nel tessuto sottocutaneo che non fuoriesce mai all’esterno del corpo.",
+        "Sanguinamento superficiale da taglio lineare della cute dell’avambraccio o della mano."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-shock-emorragie-22",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Qual è la procedura corretta di primo soccorso in caso di epistassi (sangue dal naso)?",
+      "opzioni": [
+        "Posizione antishock supina, cotone con alcol nelle narici e somministrazione di bevande calde.",
+        "Testa indietro, soffiare il naso con forza, impacchi caldi sulla nuca e tamponare sempre l’iperteso.",
+        "Testa in avanti, comprimere narici, impacchi freddi su fronte/nuca, non soffiare (se iperteso non tamponare)."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-shock-emorragie-23",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Quale procedura seguire in caso di otorragia o rinorragia da trauma cranico?",
+      "opzioni": [
+        "Tamponare strettamente orecchio o narici con garze compresse e accompagnare a piedi in auto.",
+        "Non muovere la persona (sospetto trauma), chiamare 112/118 e NON bloccare/tamponare il sangue.",
+        "Inclinare bruscamente la testa in avanti e far soffiare il naso per eliminare i coaguli."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-shock-emorragie-24",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Come si trattano le emorragie interne semplici (ecchimosi ed ematomi)?",
+      "opzioni": [
+        "Applicare subito impacchi caldo-umidi e ghiaccio soltanto dopo 48 ore.",
+        "Incidere l’ematoma con forbici pulite e applicare un laccio emostatico.",
+        "Applicare ghiaccio subito e impacchi caldo-umidi dopo circa 48 ore."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-shock-emorragie-25",
+      "categoria": "shock-emorragie",
+      "tipo": "singola",
+      "testo": "Qual è la procedura corretta nel sospetto di emorragia interna grave?",
+      "opzioni": [
+        "112/118, posizione antishock, favorire respiro, coprire, non dare liquidi (no alcol/caffè), monitorare.",
+        "Applicare impacchi caldi sull’addome e attendere qualche ora prima di allertare il 112/118.",
+        "Somministrare acqua fredda o caffè per la sete, scoprire l’infortunato e tenerlo seduto."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-lesioni-cute-01",
+      "categoria": "lesioni-cute",
+      "tipo": "singola",
+      "testo": "Quali sono le quattro funzioni della pelle indicate nella lezione sulle lesioni cutanee?",
+      "opzioni": [
+        "Termoregolatrice, contrattile, ormonale e articolare.",
+        "Protettiva, emopoietica, digestiva e respiratoria.",
+        "Protettiva, termoregolatrice, depuratrice e percettiva/sensitiva."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-lesioni-cute-02",
+      "categoria": "lesioni-cute",
+      "tipo": "singola",
+      "testo": "Quali sono le tre principali complicanze di una ferita?",
+      "opzioni": [
+        "Ipertensione arteriosa, bradicardia benigna e secchezza cutanea.",
+        "Crisi ipoglicemica, edema polmonare e prurito transitorio.",
+        "Emorragia (rischio di shock), infezione e lesioni ad organi interni."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-lesioni-cute-03",
+      "categoria": "lesioni-cute",
+      "tipo": "singola",
+      "testo": "Qual è la sequenza corretta delle tre fasi nel trattamento di una ferita superficiale?",
+      "opzioni": [
+        "1. Disinfezione → 2. Detersione → 3. Medicazione (sempre dopo autoprotezione).",
+        "1. Medicazione → 2. Disinfezione → 3. Detersione (sempre dopo autoprotezione).",
+        "1. Detersione → 2. Disinfezione → 3. Medicazione (sempre dopo autoprotezione)."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-lesioni-cute-04",
+      "categoria": "lesioni-cute",
+      "tipo": "singola",
+      "testo": "Che cosa vuol dire «detergere» una ferita e come si esegue?",
+      "opzioni": [
+        "Eliminare residui necrotici e piccoli corpi estranei lavando con acqua/fisiologica, garze e acqua ossigenata.",
+        "Distruggere i microrganismi applicando alcol denaturato o tintura di iodio sulla ferita ancora sporca.",
+        "Coprire i margini cutanei con pomata antibiotica, polvere cicatrizzante e cotone idrofilo."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-lesioni-cute-05",
+      "categoria": "lesioni-cute",
+      "tipo": "singola",
+      "testo": "Che cosa vuol dire «disinfettare» una ferita e in quale momento si esegue?",
+      "opzioni": [
+        "Dopo la detersione, applicare su ferita e bordi sostanze capaci di distruggere i microrganismi.",
+        "Prima della detersione, rimuovere meccanicamente terra e schegge usando solo acqua fredda.",
+        "Dopo la medicazione, spruzzare alcol denaturato sopra la garza e sui vestiti circostanti."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-lesioni-cute-06",
+      "categoria": "lesioni-cute",
+      "tipo": "singola",
+      "testo": "Quali prodotti sono espressamente VIETATI sulle ferite superficiali?",
+      "opzioni": [
+        "Acqua ossigenata, cerotti medicati e rete elastica.",
+        "Cotone idrofilo, alcol denaturato, pomate, spray e polveri.",
+        "Acqua corrente fredda, soluzione fisiologica e garze sterili."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-lesioni-cute-07",
+      "categoria": "lesioni-cute",
+      "tipo": "singola",
+      "testo": "Qual è la sequenza operativa corretta nel primo soccorso di una ferita superficiale?",
+      "opzioni": [
+        "Lavare mani → sciacquare sotto acqua fredda → pulire (acqua/sapone/H2O2) → rimuovere piccoli corpi → disinfettare → tamponare → coprire.",
+        "Disinfettare con alcol → estrarre qualsiasi corpo estraneo profondo → applicare cotone e pomata → lavare il giorno seguente.",
+        "Applicare polvere emostatica → tamponare con cotone idrofilo → applicare tintura di iodio → lasciare scoperta senza lavare."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-lesioni-cute-08",
+      "categoria": "lesioni-cute",
+      "tipo": "singola",
+      "testo": "Perché l’alcol denaturato è sconsigliato per disinfettare le ferite?",
+      "opzioni": [
+        "Accelera eccessivamente la coagulazione impedendo al sangue di ossigenare i bordi.",
+        "È un detergente (non disinfettante), irrita la cute, può dare allergie e ritarda la coagulazione.",
+        "Ha un’azione battericida innocua sui tessuti ma macchia in modo indelebile i bendaggi."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-lesioni-cute-09",
+      "categoria": "lesioni-cute",
+      "tipo": "singola",
+      "testo": "Perché mercurocromo (mercuriali) e tintura di iodio sono sconsigliati sulle ferite?",
+      "opzioni": [
+        "Entrambi sono consigliati su tutte le ferite gravi perché accelerano la chiusura dei margini.",
+        "Mercurocromo: solo batteriostatico, tossico, macchia e copre infezioni; Tintura di iodio: irrita i tessuti.",
+        "Mercurocromo: battericida troppo potente e indolore; Tintura di iodio: priva di azione battericida."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-lesioni-cute-10",
+      "categoria": "lesioni-cute",
+      "tipo": "singola",
+      "testo": "Quali disinfettanti sono consigliati e quali vantaggi offre l’acqua ossigenata?",
+      "opzioni": [
+        "Pomate antibiotiche, spray e polveri (distruggono le spore del tetano senza bisogno di detersione).",
+        "Alcol denaturato, mercurocromo e tintura di iodio (non irritano i tessuti e favoriscono subito la coagulazione).",
+        "Betadine, Amuchina diluita al 5% e acqua ossigenata (non irrita, attiva contro tetano, indolore, blanda antiemorragica)."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-lesioni-cute-11",
+      "categoria": "lesioni-cute",
+      "tipo": "singola",
+      "testo": "Come si fissa correttamente una garza sterile con cerotto a nastro (slide 11)?",
+      "opzioni": [
+        "Fissando le strisce lungo i bordi laterali della garza, senza incrociarle al centro.",
+        "Incrociando due strisce di cerotto a croce direttamente sul centro della garza.",
+        "Sostituendo la garza sterile con cotone idrofilo pressato sotto il cerotto."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-lesioni-cute-12",
+      "categoria": "lesioni-cute",
+      "tipo": "singola",
+      "testo": "Quali ferite rientrano nella categoria delle ferite gravi?",
+      "opzioni": [
+        "Estese, profonde/penetranti, con corpi estranei, contuse, con emorragie/fratture, al volto o orifizi.",
+        "Esclusivamente le ferite da arma da fuoco, mentre le ferite al volto sono sempre superficiali.",
+        "Qualsiasi abrasione epidermica lineare accompagnata da modesto sanguinamento capillare."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-lesioni-cute-13",
+      "categoria": "lesioni-cute",
+      "tipo": "singola",
+      "testo": "Come si medica una ferita grave con un corpo estraneo conficcato?",
+      "opzioni": [
+        "Non estrarlo, arrestare l’emorragia, stabilizzarlo con spessori attorno e attivare il 112/118.",
+        "Estrarlo con decisione, detergere la cavità con acqua ossigenata e applicare un cerotto.",
+        "Spingerlo leggermente in profondità per comprimere il vaso leso prima di fasciare."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-lesioni-cute-14",
+      "categoria": "lesioni-cute",
+      "tipo": "singola",
+      "testo": "Che cos’è il pneumotorace e quale segno distingue quello aperto da quello chiuso?",
+      "opzioni": [
+        "Spasmo bronchiale acuto; aperto: fischi espiratori; chiuso: assenza di difficoltà respiratoria.",
+        "Rottura del sacco pleurico con aria tra le sierose; aperto: ferita soffiante; chiuso: movimenti anomali toracici.",
+        "Accumulo di liquido negli alveoli; aperto: movimenti anomali toracici; chiuso: ferita soffiante."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-lesioni-cute-15",
+      "categoria": "lesioni-cute",
+      "tipo": "singola",
+      "testo": "Qual è la procedura corretta di primo soccorso nelle ferite penetranti al torace?",
+      "opzioni": [
+        "Fasciare strettamente tutto il torace, somministrare acqua fresca e mantenere il ferito in posizione prona.",
+        "112/118, lasciare aperta la ferita soffiante, rimuovere eventuali oggetti conficcati e posizione antishock.",
+        "112/118, sigillare subito se soffiante, stabilizzare oggetti, proteggere coste esposte, posizione semiseduta/fianco leso/antalgica."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-lesioni-cute-16",
+      "categoria": "lesioni-cute",
+      "tipo": "singola",
+      "testo": "Come si gestisce una ferita profonda dell’addome con fuoriuscita di intestino?",
+      "opzioni": [
+        "112/118, reinserire delicatamente l’intestino, coprire con garza compressiva e mettere in posizione semiseduta.",
+        "112/118, posizione antishock o supina con ginocchia flesse, NON farlo rientrare, coprire con oggetto concavo rovesciato.",
+        "Lavare le anse con alcol, coprire con cotone asciutto e somministrare liquidi caldi zuccherati."
+      ],
+      "corretta": 1,
+      "spiegazione": "Non coprire l’intestino fuoriuscito con garza o telino: usare una tazza o bacinella rovesciata."
+    },
+    {
+      "id": "ps-lesioni-cute-17",
+      "categoria": "lesioni-cute",
+      "tipo": "singola",
+      "testo": "Qual è la sequenza corretta per conservare un segmento dopo amputazione completa?",
+      "opzioni": [
+        "Avvolgimento in garza asciutta → conservazione a temperatura ambiente → lavaggio solo in ospedale.",
+        "Lavare brevemente (se molto sporco) → telino umido → sacchetto di plastica → contenitore con acqua e ghiaccio.",
+        "Immersione diretta in ghiaccio secco → lavaggio con alcol denaturato → avvolgimento in cotone asciutto."
+      ],
+      "corretta": 1,
+      "spiegazione": "Nell’amputazione parziale: arrestare emorragia con compressione a distanza, coprire e trasportare in P.S."
+    },
+    {
+      "id": "ps-lesioni-cute-18",
+      "categoria": "lesioni-cute",
+      "tipo": "singola",
+      "testo": "Entro quali tempi è generalmente possibile il reimpianto di un segmento amputato?",
+      "opzioni": [
+        "Entro 6-8 ore per segmenti di grandi dimensioni ed entro 12-14 ore per quelli di piccole dimensioni.",
+        "Entro 12-14 ore per segmenti di grandi dimensioni ed entro 6-8 ore per quelli di piccole dimensioni.",
+        "Entro 24-36 ore per segmenti di grandi dimensioni ed entro 2-3 ore per quelli di piccole dimensioni."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-lesioni-cute-19",
+      "categoria": "lesioni-cute",
+      "tipo": "singola",
+      "testo": "Qual è la sequenza patogenetica del tetano e il suo periodo di incubazione?",
+      "opzioni": [
+        "Virus nel sangue → incubazione 6-12 mesi → infezione respiratoria senza tossine batteriche.",
+        "Tossine sulla cute integra → incubazione 1-6 ore → lesione locale senza interessamento nervoso.",
+        "Spora nella ferita → sviluppo bacillo a 37 °C → tossine → Sistema Nervoso → sintomi (3 gg – 5 sett.)."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-lesioni-cute-20",
+      "categoria": "lesioni-cute",
+      "tipo": "singola",
+      "testo": "Come si distinguono vaccinazione (attiva) e sieroprofilassi (passiva)?",
+      "opzioni": [
+        "Vaccinazione: protezione passiva da siero; Sieroprofilassi: protezione attiva da vaccino o malattia.",
+        "Vaccinazione: preventiva, effetto ritardato, lunga durata; Sieroprofilassi: immediata, effetto rapido, breve durata.",
+        "Vaccinazione: immediata, effetto rapido, breve durata; Sieroprofilassi: preventiva, effetto ritardato, lunga durata."
+      ],
+      "corretta": 1,
+      "spiegazione": "Attiva: artificiale (vaccini) / naturale (malattia). Passiva: artificiale (siero) / naturale (madre-figlio)."
+    },
+    {
+      "id": "ps-caldo-freddo-cassetta-01",
+      "categoria": "caldo-freddo-cassetta",
+      "tipo": "singola",
+      "testo": "Qual è la corrispondenza corretta tra gradi di ustione e lesione cutanea?",
+      "opzioni": [
+        "I grado: flittene; II grado: eritema; III grado: necrosi.",
+        "I grado: eritema; II grado: flittene; III grado: necrosi.",
+        "I grado: necrosi; II grado: flittene; III grado: eritema."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-caldo-freddo-cassetta-02",
+      "categoria": "caldo-freddo-cassetta",
+      "tipo": "singola",
+      "testo": "Quali sono le quattro categorie di cause delle ustioni?",
+      "opzioni": [
+        "Termiche (calore secco o umido), da radiazioni, elettriche e chimiche (causticazioni).",
+        "Meccaniche (da taglio o punta), virali, batteriche e allergiche.",
+        "Esclusivamente termiche da fuoco vivo, elettriche e da congelamento."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-caldo-freddo-cassetta-03",
+      "categoria": "caldo-freddo-cassetta",
+      "tipo": "singola",
+      "testo": "Nella «regola del 9» per l’estensione delle ustioni nell’adulto, quali valori sono corretti?",
+      "opzioni": [
+        "Testa/collo 9%, arto sup. 9%, tronco ant. 18%, tronco post. 18%, arto inf. 18%, genitali 1%.",
+        "Testa/collo 18%, arto sup. 18%, tronco ant. 9%, tronco post. 9%, arto inf. 9%, genitali 9%.",
+        "Testa/collo 10%, arto sup. 10%, tronco ant. 20%, tronco post. 20%, arto inf. 15%, genitali 5%."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-caldo-freddo-cassetta-04",
+      "categoria": "caldo-freddo-cassetta",
+      "tipo": "singola",
+      "testo": "Oltre quale estensione corporea un’ustione è definita molto grave nel bambino e nell’adulto?",
+      "opzioni": [
+        "Al 45% nel bambino e al 60% nell’adulto.",
+        "Al 20% nel bambino e al 30% nell’adulto.",
+        "Al 5% nel bambino e al 10% nell’adulto."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-caldo-freddo-cassetta-05",
+      "categoria": "caldo-freddo-cassetta",
+      "tipo": "singola",
+      "testo": "Quali sono le due principali complicanze delle ustioni gravi?",
+      "opzioni": [
+        "Ipertensione arteriosa e crisi epilettiche.",
+        "Pneumotorace chiuso e bradicardia riflessa.",
+        "Infezioni e shock (da perdita di plasma)."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-caldo-freddo-cassetta-06",
+      "categoria": "caldo-freddo-cassetta",
+      "tipo": "singola",
+      "testo": "Qual è la procedura corretta di primo soccorso per un’ustione semplice?",
+      "opzioni": [
+        "Forare subito le flittene integre e applicare olio, dentifricio, farina o fette di patate.",
+        "Applicare ghiaccio diretto sulla cute per 2 minuti e lasciare l’ustione scoperta all’aria.",
+        "Raffreddare con acqua corrente fresca 10-15 min, NON forare bolle integre, garza umida."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-caldo-freddo-cassetta-07",
+      "categoria": "caldo-freddo-cassetta",
+      "tipo": "singola",
+      "testo": "Come si interviene in caso di ustione grave con abiti in fiamme?",
+      "opzioni": [
+        "Far correre l’infortunato all’aperto per spegnere le fiamme e somministrare subito acqua fredda.",
+        "Strappare subito gli abiti fusi sulla pelle e gettare acqua su benzina, petrolio o alcol in fiamme.",
+        "Soffocare con coperta non sintetica, NON togliere abiti aderenti, NON gettare acqua su petrolio/benzina/alcol."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-caldo-freddo-cassetta-08",
+      "categoria": "caldo-freddo-cassetta",
+      "tipo": "singola",
+      "testo": "Quali azioni completano il primo soccorso nelle ustioni gravi (es. da liquidi bollenti)?",
+      "opzioni": [
+        "Somministrare bevande zuccherate, applicare pomate grasse su tutta l’area e tenere seduto il paziente.",
+        "112/118, raffreddare con acqua fresca, coprire con garze umide/lenzuolo pulito, no bevande, antishock.",
+        "Disinfettare con alcol denaturato, rimuovere tutti gli indumenti aderenti e non chiamare il 112/118."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-caldo-freddo-cassetta-09",
+      "categoria": "caldo-freddo-cassetta",
+      "tipo": "singola",
+      "testo": "Che cosa sono le causticazioni e come si esegue il primo soccorso?",
+      "opzioni": [
+        "Lesioni cutanee da raggi solari: applicazione immediata di olio o farina senza lavare con acqua.",
+        "Lesioni cutanee da freddo intenso: riscaldamento diretto su stufa, frizione energica e alcolici caldi.",
+        "Lesioni cutanee da sostanze chimiche: autoprotezione, forte getto d’acqua almeno 10 min, togliere abiti contaminati, 112/118."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-caldo-freddo-cassetta-10",
+      "categoria": "caldo-freddo-cassetta",
+      "tipo": "singola",
+      "testo": "In caso di causticazione da polvere (es. calce viva), cosa va fatto prima del lavaggio con acqua?",
+      "opzioni": [
+        "Coprire la polvere con cerotto impermeabile senza toccare gli abiti.",
+        "Bagnare la polvere con poche gocce d’acqua lasciandola aderire alla cute.",
+        "Spazzolare via la polvere prima di dirigere il forte getto d’acqua."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-caldo-freddo-cassetta-11",
+      "categoria": "caldo-freddo-cassetta",
+      "tipo": "singola",
+      "testo": "Quali segni e sintomi caratterizzano i congelamenti?",
+      "opzioni": [
+        "Pelle secca e calda su tutto il corpo con febbre elevata e assenza di alterazioni alle estremità.",
+        "Estremità pallide/bluastre, intorpidimento, formicolio, rigidità, dolore iniziale, insensibilità, flittene e necrosi.",
+        "Estremità calde e arrossate, sudorazione profusa, prurito lieve e aumento della sensibilità tattile."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-caldo-freddo-cassetta-12",
+      "categoria": "caldo-freddo-cassetta",
+      "tipo": "singola",
+      "testo": "Qual è la procedura corretta di primo soccorso nei congelamenti?",
+      "opzioni": [
+        "Lasciare scarponi e vestiti bagnati fino all’ospedale, impedire qualsiasi movimento e non dare bevande.",
+        "112/118/Soccorso Alpino, al riparo, sostituire abiti bagnati, riscaldare gradualmente (NO calore diretto/frizioni), bevande calde zuccherate (NO alcol).",
+        "Avvicinare subito le estremità al fuoco vivo, frizionare energicamente sulle lesioni con neve e dare superalcolici."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-caldo-freddo-cassetta-13",
+      "categoria": "caldo-freddo-cassetta",
+      "tipo": "singola",
+      "testo": "Come va orientata la metallina (coperta isotermica) per proteggere dal freddo rispetto al caldo?",
+      "opzioni": [
+        "Entrambi i lati hanno lo stesso effetto termico e proteggono esclusivamente dal freddo intenso.",
+        "Lato argentato verso il corpo: protegge dal freddo (~80% calore); lato dorato verso il corpo: protegge dal caldo.",
+        "Lato dorato verso il corpo: protegge dal freddo (~80% calore); lato argentato verso il corpo: protegge dal caldo."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-caldo-freddo-cassetta-14",
+      "categoria": "caldo-freddo-cassetta",
+      "tipo": "singola",
+      "testo": "Quale normativa disciplina il pronto soccorso aziendale e le cassette di primo soccorso?",
+      "opzioni": [
+        "Legge 116 del 2021 sull’uso dei defibrillatori semiautomatici esterni.",
+        "Decreto Legislativo 81 del 1995 sul trasporto sanitario in ambulanza.",
+        "Decreto Ministeriale (D.M.) 388 del 15 luglio 2003 del Ministero della Salute."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-caldo-freddo-cassetta-15",
+      "categoria": "caldo-freddo-cassetta",
+      "tipo": "singola",
+      "testo": "Da quali fattori dipende la composizione di una cassetta di primo soccorso?",
+      "opzioni": [
+        "Tipo di soccorso necessario, tipo di rischio prevalente e numero di persone presenti.",
+        "Soltanto numero di stanze dell’edificio e presenza o meno di un parcheggio interno.",
+        "Esclusivamente superficie dei locali, anno di costruzione e distanza dal pronto soccorso."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-caldo-freddo-cassetta-16",
+      "categoria": "caldo-freddo-cassetta",
+      "tipo": "singola",
+      "testo": "Quali dotazioni di sicurezza in auto sono obbligatorie per legge secondo le slide?",
+      "opzioni": [
+        "Triangolo di segnalazione catarifrangente e gilet ad alta visibilità con bande riflettenti.",
+        "Defibrillatore semiautomatico esterno (DAE), sfigmomanometro e termometro clinico.",
+        "Estintore a polvere, pocket mask, metallina e forbici taglia-abiti."
+      ],
+      "corretta": 0,
+      "spiegazione": "Estintore, pocket mask, metallina, forbici, guanti, taglia-cintura e garze sono invece vivamente consigliati."
+    },
+    {
+      "id": "ps-caldo-freddo-cassetta-17",
+      "categoria": "caldo-freddo-cassetta",
+      "tipo": "singola",
+      "testo": "Quale differenza distingue l’Allegato 1 dall’Allegato 2 del D.M. 388/2003 in farmacia/azienda?",
+      "opzioni": [
+        "Allegato 1: cassetta di pronto soccorso (3 o più lavoratori); Allegato 2: pacchetto di medicazione (meno di 3 lavoratori).",
+        "Allegato 1: dotazione consigliata per casa; Allegato 2: dotazione obbligatoria per autovettura.",
+        "Allegato 1: pacchetto di medicazione (meno di 3 lavoratori); Allegato 2: cassetta completa (3 o più lavoratori)."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-caldo-freddo-cassetta-18",
+      "categoria": "caldo-freddo-cassetta",
+      "tipo": "singola",
+      "testo": "Quali presidi sono presenti nell’Allegato 1 (≥3 lavoratori) ma NON nell’Allegato 2 (<3 lavoratori)?",
+      "opzioni": [
+        "Visiera paraschizzi, teli sterili monouso, rete elastica, termometro e apparecchio per la pressione.",
+        "Guanti sterili monouso, soluzione di iodopovidone al 10%, soluzione fisiologica e forbici.",
+        "Garze sterili, cerotti pronti all’uso, ghiaccio istantaneo e laccio emostatico."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-caldo-freddo-cassetta-19",
+      "categoria": "caldo-freddo-cassetta",
+      "tipo": "singola",
+      "testo": "Quali soluzioni liquide sono previste sia nell’Allegato 1 sia nell’Allegato 2 del D.M. 388/2003?",
+      "opzioni": [
+        "Alcol denaturato al 70% e soluzione di mercurocromo al 2% per uso cutaneo.",
+        "Soluzione cutanea di iodopovidone al 10% di iodio e soluzione fisiologica (NaCl 0,9%).",
+        "Tintura di iodio al 5% e soluzione glucosata ipertonica al 10%."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-caldo-freddo-cassetta-20",
+      "categoria": "caldo-freddo-cassetta",
+      "tipo": "singola",
+      "testo": "Quali due strumenti diagnostici sono previsti nella cassetta per casa e nell’Allegato 1?",
+      "opzioni": [
+        "Termometro e apparecchio per misurare la pressione arteriosa.",
+        "Elettrocardiografo portatile e defibrillatore semiautomatico.",
+        "Glucometro digitale e saturimetro arterioso ospedaliero."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-malori-ambientali-01",
+      "categoria": "malori-ambientali",
+      "tipo": "singola",
+      "testo": "Quale area del Sistema Nervoso Centrale regola l’equilibrio della termoregolazione?",
+      "opzioni": [
+        "I centri termoregolatori situati nell’ipotalamo.",
+        "I gangli sensitivi del midollo spinale lombare.",
+        "I nervi periferici motori degli arti superiori."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-malori-ambientali-02",
+      "categoria": "malori-ambientali",
+      "tipo": "singola",
+      "testo": "Quali risposte fisiologiche attiva la termoregolazione rispettivamente al caldo e al freddo?",
+      "opzioni": [
+        "Caldo: brividi e vasocostrizione; Freddo: sudorazione profusa e vasodilatazione.",
+        "Caldo: vasocostrizione cutanea; Freddo: evaporazione del sudore e vasodilatazione.",
+        "Caldo: sudorazione e vasodilatazione; Freddo: brividi/pelle d’oca e vasocostrizione."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-malori-ambientali-03",
+      "categoria": "malori-ambientali",
+      "tipo": "singola",
+      "testo": "Quali condizioni ambientali favoriscono colpo di calore e colpo di sole?",
+      "opzioni": [
+        "Temperatura elevata (da 30-35 °C), ridotta ventilazione e alta umidità (>60-70%).",
+        "Temperatura inferiore a 15 °C, forte vento secco e umidità inferiore al 20%.",
+        "Alta montagna oltre i 3.000 metri con temperatura rigida e scarsa pressione atmosferica."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-malori-ambientali-04",
+      "categoria": "malori-ambientali",
+      "tipo": "singola",
+      "testo": "Che cosa differenzia il colpo di calore dal colpo di sole?",
+      "opzioni": [
+        "Colpo di calore: solo in inverno al chiuso; Colpo di sole: solo in ambiente molto umido senza sole.",
+        "Colpo di calore: clima caldo-umido (cute calda/secca, assenza sudore); Colpo di sole: esposizione diretta ai raggi solari, specie sul capo.",
+        "Colpo di calore: cute pallida e sudata con temperatura normale; Colpo di sole: ipotermia sotto 35 °C."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-malori-ambientali-05",
+      "categoria": "malori-ambientali",
+      "tipo": "singola",
+      "testo": "Qual è l’azione prioritaria e il primo soccorso nel colpo di calore / colpo di sole?",
+      "opzioni": [
+        "Riscaldare il corpo: coperta isotermica lato argento, bevande bollenti zuccherate, posizione prona e massaggi energici.",
+        "Idratare con alcolici: mantenere la persona in piedi al sole, somministrare acqua ghiacciata e coprirla con coperte.",
+        "Abbassare la temperatura: 118, ombra/fresco, semiseduta, acqua fresca (non fredda), asciugamani umidi e impacchi freddi."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-malori-ambientali-06",
+      "categoria": "malori-ambientali",
+      "tipo": "singola",
+      "testo": "Quali segni caratterizzano il collasso da calore?",
+      "opzioni": [
+        "Cute rossa, calda e secca, assenza di sudorazione, febbre molto alta e perdita immediata di lucidità.",
+        "Cute fredda, pallida e sudata, sete intensa, debolezza, tachicardia/tachipnea e temperatura corporea normale.",
+        "Temperatura corporea sotto i 35 °C, brividi intensi, torpore progressivo e allucinazioni."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-malori-ambientali-07",
+      "categoria": "malori-ambientali",
+      "tipo": "singola",
+      "testo": "Qual è l’azione prioritaria e il primo soccorso nel collasso da calore?",
+      "opzioni": [
+        "Raffreddare bruscamente: ghiaccio su tutto il corpo fino a provocare brividi intensi, posizione seduta e divieto di bere.",
+        "Idratare: ombra/fresco supino, antishock se pressione bassa, acqua fresca con sale (o soluzione salina), senza creare brividi.",
+        "Muovere il soggetto: farlo camminare lentamente all’ombra, coprirlo con coperte pesanti e dargli caffè caldo senza sale."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-malori-ambientali-08",
+      "categoria": "malori-ambientali",
+      "tipo": "singola",
+      "testo": "Quale confronto riassuntivo tra colpo di calore e collasso da calore è corretto?",
+      "opzioni": [
+        "Colpo di calore: cute fredda e umida → riscaldare; Collasso da calore: cute secca → non dare liquidi.",
+        "Colpo di calore: cute arrossata, calda e secca → raffreddare; Collasso da calore: cute pallida e sudata → idratare.",
+        "Colpo di calore: cute pallida e sudata → idratare; Collasso da calore: cute arrossata, calda e secca → raffreddare."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-malori-ambientali-09",
+      "categoria": "malori-ambientali",
+      "tipo": "singola",
+      "testo": "Sotto quale temperatura corporea si definisce l’assideramento e quali funzioni deprime?",
+      "opzioni": [
+        "Sotto i 37 °C; provoca solo arrossamento locale delle dita senza alterare le funzioni vitali.",
+        "Sotto i 35 °C; deprime le funzioni vitali (soprattutto respiratoria e cardiocircolatoria) inducendo torpore.",
+        "Sopra i 39 °C; accelera la frequenza cardiaca e provoca sudorazione calda e abbondante."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-malori-ambientali-10",
+      "categoria": "malori-ambientali",
+      "tipo": "singola",
+      "testo": "Qual è la progressione corretta dei sintomi nell’assideramento?",
+      "opzioni": [
+        "Pallore, brividi e intorpidimento → torpore, incoordinazione, bisogno di dormire → calo di respiro/circolo e incoscienza.",
+        "Coma improvviso senza brividi → risveglio brusco con sudorazione calda abbondante → crampi muscolari da calore.",
+        "Arrossamento del volto e pelle secca → febbre alta e sete intensa → recupero spontaneo permanendo al freddo."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-malori-ambientali-11",
+      "categoria": "malori-ambientali",
+      "tipo": "singola",
+      "testo": "Qual è la procedura corretta di primo soccorso nell’assideramento?",
+      "opzioni": [
+        "Esporre subito a una stufa bollente o fuoco vivo, somministrare superalcolici e lasciare dormire profondamente il soggetto.",
+        "Mantenere addosso gli abiti umidi per evitare sbalzi termici, non usare coperte e somministrare acqua fredda salata.",
+        "112/118, ambiente più caldo (NO calore diretto), abiti asciutti/tiepidi, coperte, bevande calde zuccherate (NO alcol), svegliare."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-malori-ambientali-12",
+      "categoria": "malori-ambientali",
+      "tipo": "singola",
+      "testo": "Quali tre gruppi di sintomi possono comparire negli avvelenamenti da ingestione?",
+      "opzioni": [
+        "Gastrici (dolori, nausea, vomito), nervosi (vertigini, delirio, incoscienza) e circolatori (ipo/ipertensione, shock).",
+        "Soltanto respiratori lievi (fischi espiratori, tosse secca, starnuti) e prurito senza nausea né alterazioni pressorie.",
+        "Esclusivamente cutanei locali (eritema, flittene, necrosi delle estremità) e articolari senza coinvolgimento gastrico."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-malori-ambientali-13",
+      "categoria": "malori-ambientali",
+      "tipo": "singola",
+      "testo": "Quali tre informazioni vanno raccolte subito in un avvelenamento da ingestione?",
+      "opzioni": [
+        "Pressione diastolica, temperatura esterna e orario dell’ultimo pasto del giorno precedente.",
+        "Gruppo sanguigno, data dell’ultima vaccinazione e peso dell’eventuale contenitore vuoto.",
+        "Sostanza ingerita, quantità assunta e tempo trascorso dall’ingestione."
+      ],
+      "corretta": 2,
+      "spiegazione": "Inoltre allertare 112/118, portare un campione della sostanza/vomito; se incosciente PLS con arti inferiori sollevati."
+    },
+    {
+      "id": "ps-malori-ambientali-14",
+      "categoria": "malori-ambientali",
+      "tipo": "singola",
+      "testo": "Negli avvelenamenti da ingestione, in quali casi NON va MAI provocato il vomito?",
+      "opzioni": [
+        "Sostanze corrosive, volatili, schiumogene oppure se la persona è incosciente.",
+        "Esclusivamente in caso di ingestione di acqua salata o bevande zuccherate.",
+        "Alcol, alimenti infetti, farmaci o antiparassitari in persona sveglia e cosciente."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-malori-ambientali-15",
+      "categoria": "malori-ambientali",
+      "tipo": "singola",
+      "testo": "Secondo lo schema delle slide, in quali avvelenamenti provocare il vomito è considerato INUTILE?",
+      "opzioni": [
+        "Corrosivi, volatili e schiumogeni (dove è classificato MAI).",
+        "Funghi e botulismo (perché i sintomi compaiono tardivamente).",
+        "Alcol, farmaci e antiparassitari (dove è classificato UTILE)."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-malori-ambientali-16",
+      "categoria": "malori-ambientali",
+      "tipo": "singola",
+      "testo": "Come si distinguono l’intossicazione da Stafilococco e l’infezione da Salmonella?",
+      "opzioni": [
+        "Stafilococco: 5 settimane di incubazione; Salmonella: comparsa in 30 minuti senza diarrea né febbre.",
+        "Stafilococco: 12-36 ore con paralisi del diaframma; Salmonella: 2-3 ore solo da creme e gelati.",
+        "Stafilococco: panna/creme/gelati, 2-3 ore, decorso benigno breve; Salmonella: frutti di mare/verdure/oro-fecale, 12-36 ore."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-malori-ambientali-17",
+      "categoria": "malori-ambientali",
+      "tipo": "singola",
+      "testo": "Quali caratteristiche identificano il botulismo alimentare?",
+      "opzioni": [
+        "Alimenti conservati, sintomi tardivi (12-36 ore) nervosi: disturbi oculari, afonia, arresto salivazione, paralisi diaframma.",
+        "Verdure crude non lavate, comparsa immediata con eritema cutaneo e febbre senza sintomi nervosi.",
+        "Creme e gelati freschi, sintomi rapidi (2-3 ore) solo gastrici con decorso benigno e breve."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-malori-ambientali-18",
+      "categoria": "malori-ambientali",
+      "tipo": "singola",
+      "testo": "Come si differenziano l’avvelenamento da Amanita phalloides e quello da Amanita muscaria?",
+      "opzioni": [
+        "A. phalloides: 1-6 ore, decorso sempre benigno; A. muscaria: 12-24 ore, necrosi epatica senza sintomi nervosi.",
+        "A. phalloides: 12-24 ore, morte cellule epatiche/shock; A. muscaria: 1-6 ore, disturbi nervosi (follia muscarinica), vomito, sudorazione.",
+        "Entrambi insorgono dopo 5 giorni e causano esclusivamente ustioni chimiche della mucosa orale."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-malori-ambientali-19",
+      "categoria": "malori-ambientali",
+      "tipo": "singola",
+      "testo": "Quali lesioni e sintomi provocano le sostanze caustiche ingerite (acidi o basi forti)?",
+      "opzioni": [
+        "Ustione chimica di labbra, bocca, gola, esofago e stomaco con violenti dolori retrosternali/addominali e bruciori.",
+        "Solo rash cutaneo pruriginoso alle mani senza dolore addominale né bruciore alla gola.",
+        "Sonnolenza transitoria e bradicardia lieve senza alcuna lesione della bocca o dell’esofago."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-malori-ambientali-20",
+      "categoria": "malori-ambientali",
+      "tipo": "singola",
+      "testo": "Qual è la regola di primo soccorso essenziale in caso di ingestione di sostanze caustiche?",
+      "opzioni": [
+        "Provocare immediatamente il vomito meccanico per svuotare subito lo stomaco dal caustico.",
+        "Somministrare un acido o una base opposta per neutralizzare chimicamente la sostanza ingerita.",
+        "Autoprotezione, allertare 112/118, applicare le regole generali e NON provocare il vomito."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-01",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Che cosa significano le sigle BLS e BLS-D?",
+      "opzioni": [
+        "BLS: Blood Life System; BLS-D: Blood Life System Diagnostic.",
+        "BLS: Basic Life Support; BLS-D: Basic Life Support and Defibrillation.",
+        "BLS: Breathing Lung Support; BLS-D: Breathing Lung Support Device."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-02",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Che cosa indicano le sigle NUE, RCP, DAE e PAD?",
+      "opzioni": [
+        "NUE: Normativa Urgenze Europee; RCP: Rilevazione Circolatoria Primaria; DAE: Diagnosi Aritmie Esterne; PAD: Protocollo Avanzato Defibrillazione.",
+        "NUE: Numero Unico Emergenza; RCP: Rianimazione Cardio-Polmonare; DAE: Defibrillatore semi Automatico Esterno; PAD: Public Access Defibrillation.",
+        "NUE: Nucleo Urgenze Esterne; RCP: Respirazione Controllata Passiva; DAE: Dispositivo Arterioso Elettrico; PAD: Pronto Aiuto Domiciliare."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-03",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Qual è la sequenza iniziale corretta del soccorso BLS?",
+      "opzioni": [
+        "Valutazione del respiro (G.A.S.) → sicurezza del luogo → valutazione della coscienza → pervietà vie aeree.",
+        "Sicurezza del luogo → valutazione della coscienza → pervietà vie aeree → valutazione del respiro (G.A.S.).",
+        "Valutazione della coscienza → pervietà vie aeree → sicurezza del luogo → valutazione del respiro (G.A.S.)."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-04",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Quali sono le funzioni vitali dell’ABC primario e gli organi del Triangolo della Vita?",
+      "opzioni": [
+        "ABC primario: pressione, febbre, glicemia; Triangolo della Vita: fegato, reni, cuore.",
+        "ABC primario: vista, udito, parola; Triangolo della Vita: cervello, stomaco, polmoni.",
+        "ABC primario: coscienza, respiro, circolo; Triangolo della Vita: cervello, cuore, polmoni."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-05",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Che cosa indicano le lettere A, B, C, D nella sequenza del BLS-D?",
+      "opzioni": [
+        "A: Autoprotezione (scena); B: Bendaggio (ferite); C: Coscienza (stimolo); D: Diagnosi (sintomi).",
+        "A: Airway (vie aeree); B: Breathing (respiro); C: Circulation (circolazione); D: Defibrillation (defibrillazione).",
+        "A: Attivazione (112/118); B: Barella (trasporto); C: Compressione (emorragie); D: Disinfezione (cute)."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-06",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Qual è l’ordine corretto dei 4 anelli della Catena della Sopravvivenza?",
+      "opzioni": [
+        "RCP precoce → Riconoscimento precoce e richiesta di aiuto → Assistenza post-rianimazione → Defibrillazione precoce.",
+        "Defibrillazione precoce → Assistenza post-rianimazione → Riconoscimento precoce e richiesta di aiuto → RCP precoce.",
+        "Riconoscimento precoce e richiesta di aiuto → RCP precoce → Defibrillazione precoce → Assistenza post-rianimazione."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-07",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Qual è l’obiettivo del BLS rispetto a quello della defibrillazione efficace?",
+      "opzioni": [
+        "BLS: far ripartire autonomamente il cuore; Defibrillazione: sostituire il massaggio cardiaco in caso di asistolia.",
+        "BLS: sostituire l’ospedale; Defibrillazione: ripristinare solo il respiro senza agire sul ritmo cardiaco.",
+        "BLS: prevenire danni da mancata ossigenazione cerebrale; Defibrillazione: ripresa di ritmo organizzato e pompa cardiaca."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-08",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Come si definisce la morte cardiaca improvvisa e quanto cala la sopravvivenza per ogni minuto senza RCP e DAE?",
+      "opzioni": [
+        "Evento naturale, rapido e inatteso; la sopravvivenza cala di circa il 10% per ogni minuto trascorso.",
+        "Evento traumatico, lento e atteso; la sopravvivenza cala di circa l’1% ogni dieci minuti trascorsi.",
+        "Evento prevedibile e graduale; la sopravvivenza resta stabile per almeno i primi 15 minuti."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-09",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Quali dati sull’arresto cardiaco sono riportati per l’Italia e l’Emilia-Romagna?",
+      "opzioni": [
+        "Italia: ~60.000 adulti e 400-500 bambini/anno (1-10% si salva, rianimati 3 su 10); Emilia-Romagna: ~4.000/anno.",
+        "Italia: ~600.000 casi/anno (50% si salva, rianimati 9 su 10); Emilia-Romagna: ~40.000/anno.",
+        "Italia: ~6.000 adulti/anno senza casi pediatrici (70% si salva, rianimati 8 su 10); Emilia-Romagna: ~400/anno."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-10",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Nella fase A, cosa si fa se l’infortunato è cosciente rispetto a quando è incosciente?",
+      "opzioni": [
+        "Cosciente: avviare subito la RCP; Incosciente: eseguire soltanto il controllo secondario.",
+        "Cosciente: controllo secondario; Incosciente: aiuto generico, cercare un DAE e assicurare pervietà vie aeree.",
+        "Cosciente: Posizione Laterale di Sicurezza; Incosciente: attendere 5 minuti prima di chiedere aiuto."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-11",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Che cosa va comunicato nella telefonata al N.U.E. 112/118?",
+      "opzioni": [
+        "Persona incosciente, valutazione respiro, pericoli ambientali, manovre in corso e seguire l’operatore.",
+        "Solo l’età stimata della persona, dopo aver eseguito almeno dieci minuti di massaggio cardiaco.",
+        "Solo il proprio nome e l’indirizzo approssimativo, riagganciando subito prima delle domande."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-12",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Come si assicura la pervietà delle vie aeree nella fase A e quando NON va iperesteso il capo?",
+      "opzioni": [
+        "Seduto, rotazione forzata del collo su un lato; controindicata solo nelle persone coscienti.",
+        "Supino, iperestensione del capo e sollevamento della mandibola; NON eseguire in caso di trauma grave.",
+        "Prono, flessione del capo verso lo sterno; eseguirla soprattutto in caso di sospetto trauma grave."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-13",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Che cosa significa la sigla G.A.S. e quanto tempo al massimo deve durare?",
+      "opzioni": [
+        "Guardo, Ausculto, Stimolo; almeno 30 secondi.",
+        "Garantisco, Allento, Sostengo; esattamente 1 minuto.",
+        "Guardo, Ascolto, Sento; non più di 10 secondi."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-14",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Che cosa indica la sigla P.L.S., quando si usa e quando NON si usa?",
+      "opzioni": [
+        "Posizione Laterale di Sicurezza: incosciente che respira normalmente; NON in caso di trauma grave.",
+        "Posizione Laterale di Soccorso: incosciente che NON respira; indicata soprattutto nei traumi gravi.",
+        "Protocollo Locale di Sicurezza: soggetto cosciente con dolore toracico; NON nei soggetti anziani."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-15",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Qual è la condotta corretta se l’infortunato incosciente NON respira normalmente al G.A.S.?",
+      "opzioni": [
+        "Mettere in Posizione Laterale di Sicurezza e rivalutare il respiro dopo cinque minuti.",
+        "Chiamare 112/118, iniziare la Rianimazione Cardio-Polmonare (RCP) e chiedere un defibrillatore.",
+        "Eseguire solo il controllo secondario e attendere l’ambulanza senza comprimere il torace."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-16",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Qual è il ritmo corretto tra compressioni toraciche e ventilazioni nella RCP dell’adulto?",
+      "opzioni": [
+        "30 compressioni e 2 ventilazioni (ritmo 30/2).",
+        "15 compressioni e 2 ventilazioni (ritmo 15/2).",
+        "30 compressioni e 5 ventilazioni (ritmo 30/5)."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-17",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Quali sono frequenza, profondità e sede corrette del massaggio cardiaco esterno nell’adulto?",
+      "opzioni": [
+        "140-160/min, profondità 8-9 cm, sotto le clavicole, pause lunghe ogni ciclo di 30 compressioni.",
+        "60-80/min, profondità 2-3 cm, lato sinistro del torace sulle coste, pressione residua costante.",
+        "100-120/min, profondità 5 cm (max 6 cm), centro del torace (1/2 inferiore sterno), riespansione completa."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-18",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Quali metodi di respirazione artificiale sono previsti e quanto dura ogni insufflazione efficace?",
+      "opzioni": [
+        "Bocca-bocca, bocca-naso, bocca-bocca/naso (e bocca-maschera); durata di 1 secondo ciascuna.",
+        "Esclusivamente bocca-naso; cinque insufflazioni consecutive della durata di 3 secondi ciascuna.",
+        "Esclusivamente bocca-bocca diretta; durata di 4-5 secondi ciascuna con massima pressione."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-19",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Quali aritmie maligne sono trattate dal DAE e in che percentuale sono il 1° ritmo dell’arresto cardiaco?",
+      "opzioni": [
+        "Asistolia (linea piatta) e bradicardia sinusale; 15-20% dei casi.",
+        "Fibrillazione Ventricolare (FV) e Tachicardia Ventricolare (TV) senza polso; 80-85% dei casi.",
+        "Fibrillazione atriale benigna ed extrasistoli isolate; 50% dei casi."
+      ],
+      "corretta": 1
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-20",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Come evolve entro pochi minuti una Fibrillazione Ventricolare non trattata?",
+      "opzioni": [
+        "Rimane stabile e facilmente defibrillabile per oltre trenta minuti senza RCP.",
+        "Ritorna spontaneamente a un ritmo sinusale organizzato nella maggioranza dei casi.",
+        "Degenera in tracciato piatto (asistolia), non più defibrillabile."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-21",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Come funziona il DAE «a due tasti»?",
+      "opzioni": [
+        "Analisi automatica del ritmo cardiaco e scarica manuale su comando dell’operatore (se indicata).",
+        "Analisi visiva manuale dell’ECG da parte del soccorritore e scarica automatica senza conferma.",
+        "Analisi automatica della frequenza respiratoria ed esecuzione automatica del massaggio cardiaco."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-22",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Qual è la sequenza operativa corretta della fase D (Defibrillazione) con il DAE?",
+      "opzioni": [
+        "Accensione → applicazione piastre → connessione → avvio analisi → scarica (se indicata).",
+        "Avvio analisi → accensione → scarica immediata → applicazione piastre → connessione.",
+        "Applicazione piastre → scarica preventiva → accensione → connessione → avvio analisi."
+      ],
+      "corretta": 0,
+      "spiegazione": "Garantire sempre la sicurezza: nessuno deve toccare la vittima durante analisi e scarica."
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-23",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Che cosa si esegue subito dopo l’erogazione di 1 scarica del DAE?",
+      "opzioni": [
+        "Si riprende immediatamente la RCP per 2 minuti.",
+        "Si attendono 2 minuti senza toccare il paziente.",
+        "Si erogano subito tre scariche consecutive."
+      ],
+      "corretta": 0
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-24",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Qual è il posizionamento standard delle piastre DAE nell’adulto?",
+      "opzioni": [
+        "Entrambe sovrapposte al centro dello sterno, oppure direttamente sopra un eventuale pacemaker.",
+        "Una sulla fronte e una sull’addome inferiore per attraversare encefalo e cuore.",
+        "Una sotto la clavicola destra e una sul fianco sinistro sotto l’ascella (in casi particolari antero-posteriore)."
+      ],
+      "corretta": 2
+    },
+    {
+      "id": "ps-blsd-funzioni-vitali-25",
+      "categoria": "blsd-funzioni-vitali",
+      "tipo": "singola",
+      "testo": "Che cosa stabilisce la Legge 116/2021 (art. 3 e ss.) sull’uso del DAE?",
+      "opzioni": [
+        "Divieto assoluto di installare e utilizzare DAE nei luoghi pubblici al di fuori delle ambulanze.",
+        "Uso riservato esclusivamente a medici cardiologi e anestesisti in servizio ospedaliero.",
+        "Uso consentito anche a chi non è formato, in assenza di personale sanitario o non sanitario formato."
+      ],
+      "corretta": 2
+    }
+  ]
+}

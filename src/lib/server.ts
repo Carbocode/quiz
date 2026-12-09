@@ -5,6 +5,7 @@ import { and, desc, eq, isNotNull, isNull, sql } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/d1";
 import { z } from "zod";
 import acquisizione from "../esami/acquisizione.json";
+import primoSoccorso from "../esami/primo-soccorso.json";
 import demo from "../esempio.json";
 import {
   answerSchema,
@@ -23,7 +24,7 @@ import { attempts, exams } from "./schema";
 
 const bindings = env as unknown as { DB: D1Database };
 const db = () => drizzle(bindings.DB);
-const builtInExams = [examSchema.parse(acquisizione)];
+const builtInExams = [examSchema.parse(acquisizione), examSchema.parse(primoSoccorso)];
 const demoExam = examSchema.parse(demo);
 export const listExams = createServerFn().handler(async () => {
   setResponseHeader("Cache-Control", "no-store");

@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import acquisizione from "../esami/acquisizione.json";
+import primoSoccorso from "../esami/primo-soccorso.json";
 import demo from "../esempio.json";
 import {
   evaluateResult,
@@ -91,6 +92,50 @@ describe("Acquisizione di capacità relazionali e gestionali", () => {
     expect(
       evaluateResult({ unita: "percentuale-corrette", valore: 51 }, answers, "simulazione").passed,
     ).toBe(false);
+  });
+});
+
+describe("Primo soccorso", () => {
+  const exam = examSchema.parse(primoSoccorso);
+
+  it("prevede 32 domande, tre scelte per domanda e punteggio 1/0", () => {
+    expect(exam.id).toBe("primo-soccorso");
+    expect(exam.categorie.reduce((n, c) => n + c.quota, 0)).toBe(32);
+    expect(exam.punteggi.singola).toEqual({ corretta: 1, errata: 0, omessa: 0 });
+    expect(exam.soglia).toEqual({ unita: "punti", valore: 18 });
+    expect(exam.domande).toHaveLength(160);
+    expect(exam.domande.every((q) => q.tipo === "singola" && new Set(q.opzioni).size === 3)).toBe(
+      true,
+    );
+    for (const category of exam.categorie) {
+      expect(exam.domande.filter((q) => q.categoria === category.id).length).toBeGreaterThanOrEqual(
+        category.quota,
+      );
+    }
+  });
+
+  it("assegna 1 punto alle corrette, 0 a errate o omesse e supera la soglia con 18 punti", () => {
+    const q = exam.domande.find((item) => item.tipo === "singola")!;
+    expect(points(q, q.corretta, exam.punteggi.singola)).toBe(1);
+    expect(points(q, (q.corretta + 1) % 3, exam.punteggi.singola)).toBe(0);
+    expect(points(q, null, exam.punteggi.singola)).toBe(0);
+
+    const makeAttempt = (right: number) =>
+      Array.from({ length: 32 }, (_, i) => ({
+        points: i < right ? 1 : 0,
+        maximum: 1,
+        correct: i < right,
+      }));
+    expect(evaluateResult(exam.soglia, makeAttempt(18), "simulazione")).toMatchObject({
+      score: 18,
+      maximum: 32,
+      passed: true,
+    });
+    expect(evaluateResult(exam.soglia, makeAttempt(17), "simulazione")).toMatchObject({
+      score: 17,
+      maximum: 32,
+      passed: false,
+    });
   });
 });
 
